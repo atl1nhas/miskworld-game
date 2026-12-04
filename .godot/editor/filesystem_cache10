@@ -1,0 +1,13 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796355363
+icon.svg::CompressedTexture2D::8543467831799155275::1796253741::1796253751::1::::<><><>0<>0<>51c5d6bebe72240d97f49e4a6489af6e<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://lilbat/::1796340923
+::res://niveis/::1796355346
+::res://niveis/scenes/::1796355348
+nivel_1.tscn::PackedScene::4061359108142758944::1796355348::0::1::::<><><>0<>0<><>::uid://djq74tywrn3l1::::res://Sky/scene/sky.tscn
+::res://Sky/::1796356066
+sky_spritesheet_grid.png::CompressedTexture2D::993277560395062782::1796356066::1796356068::1::::<><><>0<>0<>ee583f08318493334ed8b8dc14d8de80<>res://.godot/imported/sky_spritesheet_grid.png-a97bd504fcbe1476d56197845036de56.ctex::
+::res://Sky/scene/::1796355805
+sky.tscn::PackedScene::7825987455720119352::1796355805::0::1::::<><><>0<>0<><>::uid://ctxstxv7is20r::::res://Sky/script/sky_controller.gd<>uid://offevtewcby1::::res://Sky/sky_spritesheet_grid.png
+::res://Sky/script/::1796355565
+sky_controller.gd::GDScript::6155038162749491487::1796355565::0::1::::<>CharacterBody2D<><>0<>0<><>::
