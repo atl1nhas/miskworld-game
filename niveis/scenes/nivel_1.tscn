@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bx4l8x0y5ewh1"]
+
+[ext_resource type="PackedScene" uid="uid://djq74tywrn3l1" path="res://Sky/scene/sky.tscn" id="1_xsym1"]
+
+[node name="nivel_1" type="Node2D" unique_id=237199690]
+
+[node name="Sky" parent="." unique_id=111026711 instance=ExtResource("1_xsym1")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2038277309]
+zoom = Vector2(0.5, 0.5)

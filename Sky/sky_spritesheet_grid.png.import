@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bgvninxyl5hro"
-path="res://.godot/imported/hit_03.png-d6c30b0f232548911bde24b7504e6496.ctex"
+uid="uid://offevtewcby1"
+path="res://.godot/imported/sky_spritesheet_grid.png-a97bd504fcbe1476d56197845036de56.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://hit/hit_03.png"
-dest_files=["res://.godot/imported/hit_03.png-d6c30b0f232548911bde24b7504e6496.ctex"]
+source_file="res://Sky/sky_spritesheet_grid.png"
+dest_files=["res://.godot/imported/sky_spritesheet_grid.png-a97bd504fcbe1476d56197845036de56.ctex"]
 
 [params]
 
