@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://4dk4gmum8bad"]
+
+[ext_resource type="Script" uid="uid://cn1eqkmfr1hn2" path="res://esqueleto.gd" id="1_lrdmc"]
+[ext_resource type="SpriteFrames" uid="uid://cnjcpqg4fiidj" path="res://skeleton/skeleton_frames.tres" id="1_xvng2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tsy18"]
+size = Vector2(27.049095, 57.750412)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ddn70"]
+size = Vector2(30.370361, 41.481476)
+
+[node name="Esqueleto" type="CharacterBody2D" unique_id=1616113235]
+position = Vector2(584, 307)
+scale = Vector2(1.62, 1.62)
+collision_layer = 4
+script = ExtResource("1_lrdmc")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1408110764]
+position = Vector2(0, 25.92)
+scale = Vector2(2.6244001, 2.6244001)
+sprite_frames = ExtResource("1_xvng2")
+animation = &"attack"
+frame = 5
+frame_progress = 1.0
+offset = Vector2(-26, 0)
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1371769689]
+position = Vector2(-60.18524, 56.644302)
+scale = Vector2(2.6244004, 2.6244004)
+shape = SubResource("RectangleShape2D_tsy18")
+
+[node name="AreaEspada" type="Area2D" parent="." unique_id=1125519403]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaEspada" unique_id=878666585]
+position = Vector2(0.6172848, 112.96297)
+rotation = 1.977458
+shape = SubResource("RectangleShape2D_ddn70")
+disabled = true
