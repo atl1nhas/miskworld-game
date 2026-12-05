@@ -1,0 +1,52 @@
+extends CharacterBody2D
+
+@export var move_speed = 200.0
+@export var deceleration = 0.1
+@export var jump_force = 500.0
+@export var vida_maxima = 100
+
+var vida_atual = 0
+var esta_morta = false
+
+func _ready() -> void:
+	vida_atual = vida_maxima
+	add_to_group("player")
+
+func _physics_process(delta: float) -> void:
+	if not is_on_floor():
+		velocity += get_gravity() * delta
+	elif Input.is_action_just_pressed("ui_accept") and not esta_morta:
+		velocity.y = -jump_force
+
+	horizontal_movement()
+	move_and_slide()
+	set_animations()
+
+func horizontal_movement():
+	var movement = 0.0 if esta_morta else Input.get_axis("ui_left", "ui_right")
+	if movement:
+		velocity.x = movement * move_speed
+		$Sprite2D.flip_h = movement < 0
+	else:
+		velocity.x = move_toward(velocity.x, 0, move_speed * deceleration)
+
+func set_animations():
+	if not is_on_floor():
+		$anim.play("jump" if velocity.y < 0 else "fall")
+	elif velocity.x != 0:
+		$anim.play("move")
+	else:
+		$anim.play("idle")
+
+func receber_dano(quantidade: int):
+	if esta_morta:
+		return
+	vida_atual -= quantidade
+	print("Sky tomou ", quantidade, " de dano! Vida: ", vida_atual)
+	modulate = Color(1, 0.3, 0.3)
+	await get_tree().create_timer(0.15).timeout
+	modulate = Color(1, 1, 1)
+	if vida_atual <= 0 and not esta_morta:
+		esta_morta = true
+		await get_tree().create_timer(1.0).timeout
+		get_tree().reload_current_scene()

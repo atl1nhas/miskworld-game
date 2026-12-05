@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bx4l8x0y5ewh1"]
+
+[ext_resource type="PackedScene" uid="uid://djq74tywrn3l1" path="res://Personagens/Sky/scene/sky.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://ctnsvoyj2po2p" path="res://Personagens/Npcs/Esqueleto/esqueleto.tscn" id="2"]
+
+[sub_resource type="RectangleShape2D" id="chao"]
+size = Vector2(1400, 60)
+
+[node name="nivel_1" type="Node2D"]
+
+[node name="Chao" type="StaticBody2D" parent="."]
+position = Vector2(576, 590)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chao"]
+shape = SubResource("chao")
+
+[node name="Visual" type="ColorRect" parent="Chao"]
+offset_left = -700.0
+offset_top = -30.0
+offset_right = 700.0
+offset_bottom = 30.0
+color = Color(0.25, 0.2, 0.18, 1)
+
+[node name="Sky" parent="." instance=ExtResource("1")]
+position = Vector2(850, 400)
+
+[node name="Esqueleto" parent="." instance=ExtResource("2")]
+position = Vector2(300, 330)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(576, 324)
+zoom = Vector2(0.8, 0.8)
