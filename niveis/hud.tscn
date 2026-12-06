@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bnv0amdq1ikhy"]
+
+[ext_resource type="Texture2D" uid="uid://ccbyskb5s5u57" path="res://niveis/barra_vida_fill.png" id="1_pwyak"]
+[ext_resource type="Script" uid="uid://ckq7new43he3b" path="res://niveis/barra_de_vida.gd" id="2_6p482"]
+[ext_resource type="Texture2D" uid="uid://cm5c8uaf43dha" path="res://Arte/barra de vida/barra_vida_over_retrato2.png" id="3_wp0la"]
+[ext_resource type="Texture2D" uid="uid://chivyo8b413mt" path="res://Arte/barra de vida/barra_vida_over_retrato1.png" id="4_v7yxp"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1922965063]
+
+[node name="BarraDeVida" type="TextureProgressBar" parent="." unique_id=1803570409]
+offset_right = 638.0
+offset_bottom = 150.0
+scale = Vector2(0.6, 0.6)
+texture_over = ExtResource("3_wp0la")
+texture_progress = ExtResource("1_pwyak")
+script = ExtResource("2_6p482")
+textura_normal = ExtResource("3_wp0la")
+textura_dano = ExtResource("4_v7yxp")

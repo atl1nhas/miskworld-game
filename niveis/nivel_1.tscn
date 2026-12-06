@@ -1,12 +1,16 @@
 [gd_scene format=3 uid="uid://bx4l8x0y5ewh1"]
 
 [ext_resource type="PackedScene" uid="uid://djq74tywrn3l1" path="res://Personagens/Sky/scene/sky.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://bnv0amdq1ikhy" path="res://niveis/hud.tscn" id="1_gf8es"]
 [ext_resource type="PackedScene" uid="uid://ctnsvoyj2po2p" path="res://Personagens/Npcs/Esqueleto/esqueleto.tscn" id="2"]
+[ext_resource type="Script" uid="uid://dbck73ne6koop" path="res://niveis/camera_2d.gd" id="3_d62oh"]
 
 [sub_resource type="RectangleShape2D" id="chao"]
 size = Vector2(1400, 60)
 
 [node name="nivel_1" type="Node2D" unique_id=2070159354]
+
+[node name="HUD" parent="." unique_id=1922965063 instance=ExtResource("1_gf8es")]
 
 [node name="Chao" type="StaticBody2D" parent="." unique_id=564675191]
 position = Vector2(576, 590)
@@ -28,6 +32,8 @@ position = Vector2(709, 428)
 position = Vector2(159, 425)
 scale = Vector2(1, 1)
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1376547077]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1376547077 node_paths=PackedStringArray("target")]
 position = Vector2(576, 324)
 zoom = Vector2(0.8, 0.8)
+script = ExtResource("3_d62oh")
+target = NodePath("../Sky")

@@ -1,8 +1,8 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796566072
+::res://::1796583031
 icon.svg::CompressedTexture2D::8543467831799155275::1796509183::1796512354::1::::<><><>0<>0<>51c5d6bebe72240d97f49e4a6489af6e<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-menu_principal.gd::GDScript::8431067432121283555::1796566072::0::1::::<>Node2D<><>0<>0<><>::
-::res://Arte/::1796568696
+menu_principal.gd::GDScript::8431067432121283555::1796570680::0::1::::<>Control<><>0<>0<><>::
+::res://Arte/::1796582976
 ::res://Arte/Backgrounds/::1796512022
 ::res://Arte/Backgrounds/base/::1796512355
 bg1.jpeg::CompressedTexture2D::5458894009744619884::1796509182::1796512354::1::::<><><>0<>0<>11d789c29fbba3a15234feeb08899ca4<>res://.godot/imported/bg1.jpeg-790aaef4441c4b749021bccbd895262b.ctex::
@@ -18,17 +18,23 @@ bg10.jpg::CompressedTexture2D::6549238750402710088::1796509182::1796512355::1:::
 bg11.jpg::CompressedTexture2D::8741149772139335607::1796509182::1796512355::1::::<><><>0<>0<>61037683f523a473664c665e764e96aa<>res://.godot/imported/bg11.jpg-3eac3d31cbfc02f155a47a618d23e462.ctex::
 ::res://Arte/Backgrounds/tela inicial/::1796512354
 bg6.jpg::CompressedTexture2D::7605772323477049487::1796509182::1796512354::1::::<><><>0<>0<>a340dc72d35598eb40cead1a08ccd547<>res://.godot/imported/bg6.jpg-012c544b477f01e7d99f139a930ba886.ctex::
-::res://Arte/botões/::1796568810
+::res://Arte/barra de vida/::1796583036
+barra_vida_fill.png::CompressedTexture2D::4057932395201411503::1796582998::1796583036::1::::<><><>0<>0<>ba0140033def7fc0a82414ba0d4299ef<>res://.godot/imported/barra_vida_fill.png-db4dd3c41bf971b3e59c6bea6bb0a4c9.ctex::
+barra_vida_over_retrato1.png::CompressedTexture2D::5281996997177411867::1796582980::1796583036::1::::<><><>0<>0<>30c6a29fe76ab749270f72cd9e914959<>res://.godot/imported/barra_vida_over_retrato1.png-08726a8ace208fa7e2d2108880c91c2a.ctex::
+barra_vida_over_retrato2.png::CompressedTexture2D::5677220239582816458::1796582994::1796583036::1::::<><><>0<>0<>8692ca96b0358fbacf5fa7e4e638cc95<>res://.godot/imported/barra_vida_over_retrato2.png-196c99fde418b5622691211461f2a710.ctex::
+::res://Arte/botões/::1796568842
 Iniciar Clicado.png::CompressedTexture2D::5273335985194389846::1796568355::1796568842::1::::<><><>0<>0<>3e58570e3d64f3e4d546133648f3becc<>res://.godot/imported/Iniciar Clicado.png-bffccc0991ea7346f7e3e31f36f30ba8.ctex::
 Iniciar.png::CompressedTexture2D::9049878411500948580::1796568424::1796568842::1::::<><><>0<>0<>0ef0ac02f667dd42d51090e5995eb30f<>res://.godot/imported/Iniciar.png-8090cee57ab6e80d73fa5ffc6841db4f.ctex::
 Opções clicado.png::CompressedTexture2D::7109054987722418306::1796568482::1796568842::1::::<><><>0<>0<>4843668ac01af740e6eb3ad002217a72<>res://.godot/imported/Opções clicado.png-a473167df63f157e59a430621c6ee6d4.ctex::
 Opções.png::CompressedTexture2D::1933324631169489089::1796568233::1796568842::1::::<><><>0<>0<>4bd56141d1f4367aafed499817a6dbbf<>res://.godot/imported/Opções.png-52b6729691a861ff2f5d40291d76a27e.ctex::
 Sair clicado.png::CompressedTexture2D::2813990937491264468::1796568772::1796568842::1::::<><><>0<>0<>0c193d994a37cfc0892bb3eb30784c76<>res://.godot/imported/Sair clicado.png-9dbe54488a8272ac5f9de9692b105e50.ctex::
 Sair.png::CompressedTexture2D::8171324803017038277::1796568778::1796568842::1::::<><><>0<>0<>bc4c40b940ab2fafa6d1dab5f196e40c<>res://.godot/imported/Sair.png-c90c27f738bb173b6a6248696f6c9497.ctex::
-::res://niveis/::1796566211
-nivel_1.tscn::PackedScene::4061359108142758944::1796566098::0::1::::<><><>0<>0<><>::uid://djq74tywrn3l1::::res://Personagens/Sky/scene/sky.tscn<>uid://ctnsvoyj2po2p::::res://Personagens/Npcs/Esqueleto/esqueleto.tscn
-menu_principal.tscn::PackedScene::2356900574890251513::1796566211::0::1::::<><><>0<>0<><>::uid://dsecpi3er7iyd::::res://menu_principal.gd
-opções.tscn::PackedScene::8267376947822943388::1796566021::0::1::::<><><>0<>0<><>::
+::res://niveis/::1796584117
+barra_vida_fill.png::CompressedTexture2D::4916773312699635836::1796584117::1796584117::1::::<><><>0<>0<>6aa543849189003a11d24c185d5e27cf<>res://.godot/imported/barra_vida_fill.png-8b1cb313c9dd8aab8f187aab0db32e3a.ctex::
+nivel_1.tscn::PackedScene::4061359108142758944::1796578360::0::1::::<><><>0<>0<><>::uid://djq74tywrn3l1::::res://Personagens/Sky/scene/sky.tscn<>uid://ctnsvoyj2po2p::::res://Personagens/Npcs/Esqueleto/esqueleto.tscn<>uid://dbck73ne6koop::::res://niveis/camera_2d.gd
+menu_principal.tscn::PackedScene::2356900574890251513::1796571614::0::1::::<><><>0<>0<><>::uid://dsecpi3er7iyd::::res://menu_principal.gd<>uid://d163f7tnau01m::::res://Arte/botões/Iniciar.png<>uid://chepcqwkyrsnm::::res://Arte/botões/Iniciar Clicado.png<>uid://2srtr14vtj50::::res://Arte/botões/Opções.png<>uid://c8jxdketcpkgw::::res://Arte/botões/Opções clicado.png<>uid://dooir4wsv477n::::res://Arte/botões/Sair.png<>uid://bgdeaww2h54ey::::res://Arte/botões/Sair clicado.png<>uid://dgmj7ust8dgot::::res://Arte/Backgrounds/tela inicial/bg6.jpg
+opções.tscn::PackedScene::8267376947822943388::1796571616::0::1::::<><><>0<>0<><>::
+camera_2d.gd::GDScript::7234245456517915683::1796578342::0::1::::<>Camera2D<><>0<>0<><>::
 ::res://Personagens/::1796511990
 ::res://Personagens/Npcs/::1796511990
 ::res://Personagens/Npcs/Esqueleto/::1796511990
@@ -76,7 +82,8 @@ lilbat.png::CompressedTexture2D::6980468353144710785::1796509182::1796512354::1:
 Lilwalk.png::CompressedTexture2D::6290719667782573298::1796509182::1796512354::1::::<><><>0<>0<>4f9970f461cf33d30cb56a2a9b170676<>res://.godot/imported/Lilwalk.png-25732faf1bb1d44a27de5664cb5b036b.ctex::
 ::res://Personagens/Sky/::1796512354
 sky_spritesheet_grid.png::CompressedTexture2D::993277560395062782::1796509183::1796512354::1::::<><><>0<>0<>a169df8a79c66fcb26d298f65ed127e6<>res://.godot/imported/sky_spritesheet_grid.png-385f6e1b697d3885963e989d4bffde2e.ctex::
-::res://Personagens/Sky/scene/::1796566284
-sky.tscn::PackedScene::7825987455720119352::1796566284::0::1::::<><><>0<>0<><>::uid://ctxstxv7is20r::::res://Personagens/Sky/script/sky_controller.gd<>uid://offevtewcby1::::res://Personagens/Sky/sky_spritesheet_grid.png
+::res://Personagens/Sky/scene/::1796571616
+sky.tscn::PackedScene::7825987455720119352::1796571616::0::1::::<><><>0<>0<><>::uid://ctxstxv7is20r::::res://Personagens/Sky/script/sky_controller.gd<>uid://offevtewcby1::::res://Personagens/Sky/sky_spritesheet_grid.png
 ::res://Personagens/Sky/script/::1796511990
 sky_controller.gd::GDScript::6155038162749491487::1796510200::0::1::::<>CharacterBody2D<><>0<>0<><>::
+::res://UI/::1796583030

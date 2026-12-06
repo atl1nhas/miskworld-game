@@ -1,5 +1,7 @@
 extends CharacterBody2D
 
+signal vida_mudou(nova_vida: float)
+
 @export var move_speed = 200.0
 @export var deceleration = 0.1
 @export var jump_force = 500.0
@@ -7,6 +9,7 @@ extends CharacterBody2D
 
 var vida_atual = 0
 var esta_morta = false
+
 
 func _ready() -> void:
 	vida_atual = vida_maxima
@@ -41,7 +44,13 @@ func set_animations():
 func receber_dano(quantidade: int):
 	if esta_morta:
 		return
-	vida_atual -= quantidade
+	vida_atual = max(vida_atual - quantidade, 0)
+	vida_mudou.emit(vida_atual)
+
+	var camera = get_tree().get_first_node_in_group("camera")
+	if camera and camera.has_signal("camera_add_trauma"):
+		camera.camera_add_trauma.emit(0.5)
+
 	print("Sky tomou ", quantidade, " de dano! Vida: ", vida_atual)
 	modulate = Color(1, 0.3, 0.3)
 	await get_tree().create_timer(0.15).timeout
