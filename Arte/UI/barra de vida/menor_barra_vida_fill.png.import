@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ccbyskb5s5u57"
-path="res://.godot/imported/barra_vida_fill.png-8b1cb313c9dd8aab8f187aab0db32e3a.ctex"
+uid="uid://bvk44o3c4e5d4"
+path="res://.godot/imported/menor_barra_vida_fill.png-c77d14df2920549c9399779d82e86655.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://niveis/barra_vida_fill.png"
-dest_files=["res://.godot/imported/barra_vida_fill.png-8b1cb313c9dd8aab8f187aab0db32e3a.ctex"]
+source_file="res://Arte/UI/barra de vida/menor_barra_vida_fill.png"
+dest_files=["res://.godot/imported/menor_barra_vida_fill.png-c77d14df2920549c9399779d82e86655.ctex"]
 
 [params]
 

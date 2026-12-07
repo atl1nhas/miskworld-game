@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://b8pgrqcub2f00"]
+
+[ext_resource type="Script" uid="uid://w8uhpafom0gk" path="res://timer.gd" id="1_qdhxh"]
+[ext_resource type="FontFile" uid="uid://cgj3fu566pobd" path="res://New_Rocker/NewRocker-Regular.ttf" id="2_ye2uk"]
+
+[node name="timer" type="Node2D" unique_id=584174954]
+script = ExtResource("1_qdhxh")
+
+[node name="Label" type="Label" parent="." unique_id=812688628]
+offset_left = 1140.0
+offset_top = -48.0
+offset_right = 1264.0
+offset_bottom = 15.0
+theme_override_fonts/font = ExtResource("2_ye2uk")
+theme_override_font_sizes/font_size = 50
+text = "00:00"
+
+[node name="Timer" type="Timer" parent="." unique_id=2016373912]
+wait_time = 120.0
+one_shot = true

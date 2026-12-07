@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://bnv0amdq1ikhy" path="res://niveis/hud.tscn" id="1_gf8es"]
 [ext_resource type="PackedScene" uid="uid://ctnsvoyj2po2p" path="res://Personagens/Npcs/Esqueleto/esqueleto.tscn" id="2"]
 [ext_resource type="Script" uid="uid://dbck73ne6koop" path="res://niveis/camera_2d.gd" id="3_d62oh"]
+[ext_resource type="PackedScene" uid="uid://b8pgrqcub2f00" path="res://timer.tscn" id="5_xnv61"]
 
 [sub_resource type="RectangleShape2D" id="chao"]
 size = Vector2(1400, 60)
@@ -39,3 +40,6 @@ position = Vector2(576, 324)
 zoom = Vector2(0.8, 0.8)
 script = ExtResource("3_d62oh")
 target = NodePath("../Sky")
+
+[node name="timer" parent="Camera2D" unique_id=584174954 instance=ExtResource("5_xnv61")]
+position = Vector2(-576, -324)
