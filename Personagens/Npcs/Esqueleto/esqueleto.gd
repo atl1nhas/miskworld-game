@@ -22,8 +22,10 @@ func _physics_process(delta):
 	if not is_on_floor():
 		velocity.y += gravidade * delta
 
-	if jogador == null:
+	# Sky morta (ou inexistente): para tudo e não ataca mais
+	if jogador == null or jogador.esta_morta:
 		velocity.x = 0
+		colisao_espada.set_deferred("disabled", true)
 		animacao.play("idle")
 		move_and_slide()
 		return
@@ -32,7 +34,6 @@ func _physics_process(delta):
 	var distancia = abs(diferenca)
 	var direcao = sign(diferenca)
 
-	# Só permite virar de lado se NÃO estiver no meio de uma espadada
 	if direcao != 0 and animacao.animation != "attack":
 		animacao.flip_h = direcao < 0
 		area_espada.scale.x = direcao
@@ -40,19 +41,16 @@ func _physics_process(delta):
 	if distancia > alcance_visao:
 		velocity.x = 0
 		animacao.play("idle")
-
 	elif distancia <= distancia_ataque:
 		velocity.x = 0
 		if animacao.animation != "attack" or not animacao.is_playing():
-			ja_acertou_neste_ataque = false # Reseta a trava para o novo golpe
+			ja_acertou_neste_ataque = false
 			animacao.play("attack")
 	else:
-		# Só volta a andar se terminou o ataque atual
 		if animacao.animation != "attack" or not animacao.is_playing():
 			velocity.x = direcao * velocidade
 			animacao.play("walk")
 
-	# Liga a hitbox apenas nos frames do golpe e se ainda não acertou
 	if animacao.animation == "attack" and (animacao.frame == 3 or animacao.frame == 4) and not ja_acertou_neste_ataque:
 		colisao_espada.disabled = false
 	else:
@@ -62,6 +60,8 @@ func _physics_process(delta):
 
 func _on_area_espada_body_entered(body):
 	if body.is_in_group("player") and not ja_acertou_neste_ataque:
+		if body.get("esta_morta"):
+			return
 		ja_acertou_neste_ataque = true
 		if body.has_method("receber_dano"):
 			body.receber_dano(dano)

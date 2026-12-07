@@ -1,0 +1,91 @@
+
+extends CharacterBody2D
+
+@onready var animacao = $AnimatedSprite2D
+@onready var area_dano = $AreaDano
+
+@export var velocidade = 100.0
+@export var alcance_visao = 300.0
+@export var distancia_ataque = 40.0
+
+@export var dano = 10
+@export var intervalo_dano = 1.0
+
+var gravidade = 980.0
+var jogador = null
+var tempo_dano = 0.0
+
+
+func _ready():
+	jogador = get_tree().get_first_node_in_group("player")
+	animacao.play("idle")
+
+
+func _physics_process(delta):
+
+	# Gravidade
+	if not is_on_floor():
+		velocity.y += gravidade * delta
+
+	# Perseguição do Player
+	if jogador == null:
+		velocity.x = 0
+		animacao.play("idle")
+	else:
+		var diferenca = jogador.global_position.x - global_position.x
+		var distancia = global_position.distance_to(jogador.global_position)
+
+		if distancia > alcance_visao:
+			velocity.x = 0
+			animacao.play("idle")
+
+		elif distancia <= distancia_ataque:
+			velocity.x = 0
+			animacao.flip_h = diferenca < 0
+
+			if animacao.animation != "attack":
+				animacao.play("attack")
+
+		else:
+			var direcao = sign(diferenca)
+
+			velocity.x = direcao * velocidade
+			animacao.flip_h = direcao < 0
+			animacao.play("move")
+
+	move_and_slide()
+
+	# Verifica se o Player está dentro da hitbox
+	verificar_dano(delta)
+
+
+func verificar_dano(delta):
+
+	var player_dentro = false
+
+	for corpo in area_dano.get_overlapping_bodies():
+
+		if corpo.is_in_group("player"):
+			player_dentro = true
+
+			tempo_dano -= delta
+
+			if tempo_dano <= 0:
+				corpo.receber_dano(dano)
+				tempo_dano = intervalo_dano
+
+			break
+
+	# Reinicia o contador quando o Player sai da hitbox
+	if not player_dentro:
+		tempo_dano = 0.0
+
+
+@export var vida = 100
+
+func receber_dano(quantidade: int):
+	vida -= quantidade
+	print(name, " recebeu ", quantidade, " de dano. Vida: ", vida)
+
+	if vida <= 0:
+		queue_free()
