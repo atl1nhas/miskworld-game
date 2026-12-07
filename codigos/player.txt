@@ -1,0 +1,72 @@
+
+extends CharacterBody2D
+
+@onready var animacao = $Sprite2D
+@onready var camera = $Camera2D
+
+const VELOCIDADE = 200.0
+const GRAVIDADE = 980.0
+const PROJETIL = preload("res://Projetil.tscn")
+
+@export var vida_maxima = 100
+var vida_atual = 100
+var esta_morto = false
+
+var direcao_olhando = 1
+
+func _ready():
+	vida_atual = vida_maxima
+	add_to_group("player")
+	camera.enabled = true
+
+func _physics_process(delta):
+	if not is_on_floor():
+		velocity.y += GRAVIDADE * delta
+
+	if esta_morto:
+		velocity.x = 0
+		move_and_slide()
+		return
+
+	var direcao = Input.get_axis("ui_left", "ui_right")
+	velocity.x = direcao * VELOCIDADE
+
+	if direcao != 0:
+		direcao_olhando = sign(direcao)
+		animacao.flip_h = direcao < 0
+
+	# Disparar com Espaço
+	if Input.is_action_just_pressed("ui_accept"):
+		atirar()
+
+	move_and_slide()
+
+func atirar():
+	var novo_projetil = PROJETIL.instantiate()
+
+	novo_projetil.direcao = Vector2(direcao_olhando, 0)
+
+	get_tree().current_scene.add_child(novo_projetil)
+
+	novo_projetil.global_position = global_position + Vector2(direcao_olhando * 30, -5)
+
+func receber_dano(quantidade: int):
+	if esta_morto:
+		return
+
+	vida_atual -= quantidade
+	print("Player tomou ", quantidade, " de dano! Vida restante: ", vida_atual)
+
+	modulate = Color(1, 0.3, 0.3)
+	await get_tree().create_timer(0.15).timeout
+	modulate = Color(1, 1, 1)
+
+	if vida_atual <= 0:
+		morrer()
+
+func morrer():
+	esta_morto = true
+	print("Player morreu!")
+
+	await get_tree().create_timer(1.0).timeout
+	get_tree().reload_current_scene()
