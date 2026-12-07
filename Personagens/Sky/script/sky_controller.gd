@@ -34,6 +34,10 @@ func horizontal_movement():
 		velocity.x = move_toward(velocity.x, 0, move_speed * deceleration)
 
 func set_animations():
+	if esta_morta:
+		if $anim.current_animation != "die":
+			$anim.play("die")
+		return
 	if not is_on_floor():
 		$anim.play("jump" if velocity.y < 0 else "fall")
 	elif velocity.x != 0:
@@ -52,10 +56,13 @@ func receber_dano(quantidade: int):
 		camera.camera_add_trauma.emit(0.5)
 
 	print("Sky tomou ", quantidade, " de dano! Vida: ", vida_atual)
+
+	if vida_atual <= 0:
+		esta_morta = true   # marca a morte já, antes de qualquer await
+		await get_tree().create_timer(1.5).timeout
+		get_tree().reload_current_scene()
+		return
+
 	modulate = Color(1, 0.3, 0.3)
 	await get_tree().create_timer(0.15).timeout
 	modulate = Color(1, 1, 1)
-	if vida_atual <= 0 and not esta_morta:
-		esta_morta = true
-		await get_tree().create_timer(1.0).timeout
-		get_tree().reload_current_scene()

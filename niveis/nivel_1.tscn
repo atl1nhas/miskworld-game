@@ -14,22 +14,24 @@ size = Vector2(1400, 60)
 
 [node name="Chao" type="StaticBody2D" parent="." unique_id=564675191]
 position = Vector2(576, 590)
+scale = Vector2(5, 15)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Chao" unique_id=1521529015]
+position = Vector2(-3, 27.600002)
 shape = SubResource("chao")
 
 [node name="Visual" type="ColorRect" parent="Chao" unique_id=1935276108]
-offset_left = -700.0
-offset_top = -30.0
-offset_right = 700.0
-offset_bottom = 30.0
+offset_left = -698.0
+offset_top = -2.3999977
+offset_right = 702.0
+offset_bottom = 57.600002
 color = Color(0.25, 0.2, 0.18, 1)
 
 [node name="Sky" parent="." unique_id=1857103955 instance=ExtResource("1")]
-position = Vector2(709, 428)
+position = Vector2(-37, 422)
 
 [node name="Esqueleto" parent="." unique_id=854523904 instance=ExtResource("2")]
-position = Vector2(159, 425)
+position = Vector2(1072, 436)
 scale = Vector2(1, 1)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1376547077 node_paths=PackedStringArray("target")]
