@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://b50p10rjkeo11"]
 
 [ext_resource type="Texture2D" uid="uid://c1sik5x6p35dp" path="res://Arte/Backgrounds/tela inicial/bg.png" id="1_bnuo2"]
+[ext_resource type="Script" uid="uid://beiq5emor2emk" path="res://niveis/main_menu.gd" id="1_y02t0"]
 [ext_resource type="FontFile" uid="uid://cgj3fu566pobd" path="res://New_Rocker/NewRocker-Regular.ttf" id="2_y02t0"]
 
 [sub_resource type="Image" id="Image_jix8l"]
@@ -2009,6 +2010,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_y02t0")
 
 [node name="Background" type="TextureRect" parent="." unique_id=2104717779]
 layout_mode = 1
@@ -2115,3 +2117,7 @@ offset_left = 72.0
 offset_top = 173.0
 offset_right = 112.0
 offset_bottom = 213.0
+
+[connection signal="pressed" from="CenterContainer/MenuContainer/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="CenterContainer/MenuContainer/OptionsButton" to="." method="_on_options_button_pressed"]
+[connection signal="pressed" from="CenterContainer/MenuContainer/QuitButton" to="." method="_on_quit_button_pressed"]
