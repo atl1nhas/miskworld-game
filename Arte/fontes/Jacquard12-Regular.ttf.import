@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://bgu8t3u0102hl"
-path="res://.godot/imported/Jacquard12-Regular.ttf-fefa96ec6e78d23fb7a8753f53d79697.fontdata"
+path="res://.godot/imported/Jacquard12-Regular.ttf-1072bd3ee685195d4592cde224b00e97.fontdata"
 
 [deps]
 
-source_file="res://Jacquard12-Regular.ttf"
-dest_files=["res://.godot/imported/Jacquard12-Regular.ttf-fefa96ec6e78d23fb7a8753f53d79697.fontdata"]
+source_file="res://Arte/fontes/Jacquard12-Regular.ttf"
+dest_files=["res://.godot/imported/Jacquard12-Regular.ttf-1072bd3ee685195d4592cde224b00e97.fontdata"]
 
 [params]
 
