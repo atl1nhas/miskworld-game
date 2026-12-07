@@ -1,7 +1,9 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796653321
+::res://::1796655091
 icon.svg::CompressedTexture2D::8543467831799155275::1796652984::1796652984::1::::<><><>0<>0<>51c5d6bebe72240d97f49e4a6489af6e<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 OFL.txt::TextFile::-1::1796652983::0::1::::<><><>0<>0<><>::
+timer.gd::GDScript::1613506654429987354::1796654897::0::1::::<>Node2D<><>0<>0<><>::
+timer.tscn::PackedScene::4734013694886372199::1796655091::0::1::::<><><>0<>0<><>::uid://w8uhpafom0gk::::res://timer.gd<>uid://cgj3fu566pobd::::res://New_Rocker/NewRocker-Regular.ttf
 ::res://Arte/::1796653360
 ::res://Arte/Backgrounds/::1796652983
 ::res://Arte/Backgrounds/base/::1796653216
@@ -29,7 +31,7 @@ Sair.png::CompressedTexture2D::8171324803017038277::1796652983::1796653217::1:::
 ::res://Arte/fontes/::1796653212
 Jacquard12-Regular.ttf::FontFile::2850880394169513965::1796652983::1796653212::1::::<><><>0<>0<>16c3dc19416d6bd6021d84095be1b63d<>res://.godot/imported/Jacquard12-Regular.ttf-1072bd3ee685195d4592cde224b00e97.fontdata::
 ::res://Arte/UI/::1796653360
-::res://Arte/UI/barra de vida/::1796653370
+::res://Arte/UI/barra de vida/::1796653372
 barra_de_vida.gd::GDScript::5509726252355196001::1796652984::0::1::::<>TextureProgressBar<><>0<>0<><>::
 barra_vida_fill.png::CompressedTexture2D::4916773312699635836::1796652984::1796653372::1::::<><><>0<>0<>874509c4ce15f4a0545e0aa375c10e61<>res://.godot/imported/barra_vida_fill.png-16a79e921e2f4f90f54712ac2c34a7dc.ctex::
 barra_vida_over_retrato1.png::CompressedTexture2D::5281996997177411867::1796652983::1796653372::1::::<><><>0<>0<>471a32244557cfd528a9757e8da54bfb<>res://.godot/imported/barra_vida_over_retrato1.png-14e7efcc4e75db5ea3dd8489d42481f5.ctex::
@@ -40,17 +42,21 @@ menor_barra_vida_over_retrato2.png::CompressedTexture2D::598701690125100338::179
 ::res://New_Rocker/::1796653212
 NewRocker-Regular.ttf::FontFile::5214263932029585573::1796652983::1796653212::1::::<><><>0<>0<>ea73eb018dde4b2cfa9b4fd1ea171af7<>res://.godot/imported/NewRocker-Regular.ttf-d24762600b090b5899fd3cf2bcada50c.fontdata::
 OFL.txt::TextFile::-1::1796652983::0::1::::<><><>0<>0<><>::
-::res://niveis/::1796653370
+::res://niveis/::1796655092
 camera_2d.gd::GDScript::7234245456517915683::1796652984::0::1::::<>Camera2D<><>0<>0<><>::
 hud.tscn::PackedScene::3343746144318591694::1796652984::0::1::::<><><>0<>0<><>::uid://isar87fo5shm::::res://Arte/barra de vida/menor_barra_vida_over_retrato2.png<>uid://ckq7new43he3b::::res://niveis/barra_de_vida.gd<>uid://bvk44o3c4e5d4::::res://Arte/barra de vida/menor_barra_vida_fill.png<>uid://cv3eqs78v4dca::::res://Arte/barra de vida/menor_barra_vida_over_retrato1.png
 main_menu.gd::GDScript::2684716355270052570::1796652984::0::1::::<>Control<><>0<>0<><>::
 main_menu.tscn::PackedScene::4544653961986476390::1796652984::0::1::::<><><>0<>0<><>::uid://c1sik5x6p35dp::::res://Arte/Backgrounds/tela inicial/bg.png<>uid://beiq5emor2emk::::res://niveis/main_menu.gd<>uid://cgj3fu566pobd::::res://New_Rocker/NewRocker-Regular.ttf
-nivel_1.tscn::PackedScene::4061359108142758944::1796652984::0::1::::<><><>0<>0<><>::uid://djq74tywrn3l1::::res://Personagens/Sky/scene/sky.tscn<>uid://bnv0amdq1ikhy::::res://niveis/hud.tscn<>uid://ctnsvoyj2po2p::::res://Personagens/Npcs/Esqueleto/esqueleto.tscn<>uid://dbck73ne6koop::::res://niveis/camera_2d.gd
+nivel_1.tscn::PackedScene::4061359108142758944::1796655092::0::1::::<><><>0<>0<><>::uid://djq74tywrn3l1::::res://Personagens/Sky/scene/sky.tscn<>uid://bnv0amdq1ikhy::::res://niveis/hud.tscn<>uid://ctnsvoyj2po2p::::res://Personagens/Npcs/Esqueleto/esqueleto.tscn<>uid://dbck73ne6koop::::res://niveis/camera_2d.gd<>uid://b8pgrqcub2f00::::res://timer.tscn
 opções.tscn::PackedScene::8267376947822943388::1796652984::0::1::::<><><>0<>0<><>::
 timer.gd::GDScript::40415706972204966::1796653279::0::1::::<>Node2D<><>0<>0<><>::
-timer.tscn::PackedScene::2519613631504056985::1796653290::0::1::::<><><>0<>0<><>::
+timer.tscn::PackedScene::2519613631504056985::1796653372::0::1::::<><><>0<>0<><>::
 ::res://Personagens/::1796652984
-::res://Personagens/Npcs/::1796652984
+::res://Personagens/Npcs/::1796655257
+slime.gd::GDScript::3443740239751255057::1796655256::0::1::::<>CharacterBody2D<><>0<>0<><>::
+slime.json::JSON::-1::1796655256::0::1::::<><><>0<>0<><>::
+slime.tscn::PackedScene::3504590985301465979::1796655256::0::1::::<><><>0<>0<><>::
+slime_frames.tres::SpriteFrames::6125594864597664153::1796655257::0::1::::<><><>0<>0<><>::
 ::res://Personagens/Npcs/Esqueleto/::1796652984
 esqueleto.gd::GDScript::5739242140981801201::1796652984::0::1::::<>CharacterBody2D<><>0<>0<><>::
 esqueleto.tscn::PackedScene::6134397487701208229::1796652984::0::1::::<><><>0<>0<><>::uid://cn1eqkmfr1hn2::::res://Personagens/Npcs/Esqueleto/esqueleto.gd<>uid://cnjcpqg4fiidj::::res://Personagens/Npcs/Esqueleto/skeleton/skeleton_frames.tres
@@ -94,6 +100,36 @@ skeleton_walk_06.png::CompressedTexture2D::1801476447764975674::1796652984::1796
 lilbat.png::CompressedTexture2D::6980468353144710785::1796652984::1796653213::1::::<><><>0<>0<>bf88b83731980c47a722162558b15cde<>res://.godot/imported/lilbat.png-79dc9468ed7bf8113e430138a2b61593.ctex::
 ::res://Personagens/Npcs/Lilbat/Idle/::1796653213
 Lilwalk.png::CompressedTexture2D::6290719667782573298::1796652984::1796653213::1::::<><><>0<>0<>4f9970f461cf33d30cb56a2a9b170676<>res://.godot/imported/Lilwalk.png-25732faf1bb1d44a27de5664cb5b036b.ctex::
+::res://Personagens/Npcs/slime/::1796655257
+::res://Personagens/Npcs/slime/attack/::1796655257
+slime_attack_01.png::CompressedTexture2D::6278800804072076960::1796655256::1796655283::1::::<><><>0<>0<>555705c48ddadd824365964609b95103<>res://.godot/imported/slime_attack_01.png-07829efb56c147c316be8188b51b044c.ctex::
+slime_attack_02.png::CompressedTexture2D::4498091792695117137::1796655257::1796655283::1::::<><><>0<>0<>310d25ed0358724bb305c5457fca0bcc<>res://.godot/imported/slime_attack_02.png-d2f9f91bf191ea0aae2bff9bb7e85ebf.ctex::
+slime_attack_03.png::CompressedTexture2D::6863910461746304821::1796655257::1796655283::1::::<><><>0<>0<>63afb99d907d85ec30a32e7b99c28444<>res://.godot/imported/slime_attack_03.png-c0e97e39143695d7b685fb95cee32007.ctex::
+slime_attack_04.png::CompressedTexture2D::4453545124270093436::1796655257::1796655283::1::::<><><>0<>0<>14e0c0480177685b7b9ddc0f6ee16578<>res://.godot/imported/slime_attack_04.png-daac5cbb89e438893aec25ac2f655328.ctex::
+slime_attack_05.png::CompressedTexture2D::8218843418777362542::1796655257::1796655283::1::::<><><>0<>0<>a3f994fabe9a64ea0d332895e0868024<>res://.godot/imported/slime_attack_05.png-d89c104023de546ce434bf37b26b3fe8.ctex::
+slime_attack_06.png::CompressedTexture2D::8236325886970799681::1796655257::1796655283::1::::<><><>0<>0<>d6bfbf25fc60a9c4c677ccaf260f5c53<>res://.godot/imported/slime_attack_06.png-e25161c9427b6f8ad06b0a949c233965.ctex::
+::res://Personagens/Npcs/slime/death/::1796655257
+slime_death_01.png::CompressedTexture2D::154967393402260488::1796655257::1796655283::1::::<><><>0<>0<>b15d57510064d9379487cf002d8a7607<>res://.godot/imported/slime_death_01.png-3b50f165f10c43f5554e32876be3809c.ctex::
+slime_death_02.png::CompressedTexture2D::7606212224995028858::1796655257::1796655283::1::::<><><>0<>0<>a6b0866464a27ff1fa00c7241ecff11a<>res://.godot/imported/slime_death_02.png-01162dbf828d8832e990fcd77cd2fea0.ctex::
+slime_death_03.png::CompressedTexture2D::4141106343478598632::1796655257::1796655283::1::::<><><>0<>0<>557fcbffabcec66a48feb6cc16edd56f<>res://.godot/imported/slime_death_03.png-9146bd6c2fcb9e5f165a276286025798.ctex::
+slime_death_04.png::CompressedTexture2D::451178773973042749::1796655257::1796655283::1::::<><><>0<>0<>757aab945e4c2c93842225aea16920fd<>res://.godot/imported/slime_death_04.png-c0d8fb21e2e56656ad6544ca4677807e.ctex::
+slime_death_05.png::CompressedTexture2D::1713156903636763071::1796655257::1796655283::1::::<><><>0<>0<>d7e5104235e6f198eba939688fd7a873<>res://.godot/imported/slime_death_05.png-d6bf5a1a10a92cb2c949865ff938b9d8.ctex::
+::res://Personagens/Npcs/slime/hurt/::1796655257
+slime_hurt_01.png::CompressedTexture2D::3178452901752577540::1796655257::1796655283::1::::<><><>0<>0<>c10e5459d09ae6d874bf637db7e78964<>res://.godot/imported/slime_hurt_01.png-66c25735b45dcce86e206f084d73d550.ctex::
+slime_hurt_02.png::CompressedTexture2D::6626334087981851959::1796655257::1796655283::1::::<><><>0<>0<>285e898478a60c34f33d54a90d9a43ed<>res://.godot/imported/slime_hurt_02.png-ffd4f19e44998c6d84d860486233047e.ctex::
+slime_hurt_03.png::CompressedTexture2D::5063645714639994172::1796655257::1796655283::1::::<><><>0<>0<>642b31d9aa58a6ee8f57dec551c8893f<>res://.godot/imported/slime_hurt_03.png-5d20b76382c2b0a43477414b9e8683e4.ctex::
+::res://Personagens/Npcs/slime/idle/::1796655257
+slime_idle_01.png::CompressedTexture2D::3380704690606294349::1796655257::1796655283::1::::<><><>0<>0<>f93d9229f433b2ea55567c0e0426ae94<>res://.godot/imported/slime_idle_01.png-9c29d68ec6b42788a9a7539d9efe78c2.ctex::
+slime_idle_02.png::CompressedTexture2D::1651514639483401090::1796655257::1796655283::1::::<><><>0<>0<>c6e71bfe4414afaeca7256d49d047620<>res://.godot/imported/slime_idle_02.png-aab0107e3e7cc1842bd42192d35e0e38.ctex::
+slime_idle_03.png::CompressedTexture2D::7091597120021247132::1796655257::1796655283::1::::<><><>0<>0<>19535c053bf6be467b972fc850276d8d<>res://.godot/imported/slime_idle_03.png-74d9eb297ecbf5b00fcd0421cd60770c.ctex::
+slime_idle_04.png::CompressedTexture2D::8422943339228921566::1796655257::1796655283::1::::<><><>0<>0<>6ac4cbf2231d73f3766a952ea8bacbc0<>res://.godot/imported/slime_idle_04.png-89774e94a6d0f566023d421dd04c5f66.ctex::
+::res://Personagens/Npcs/slime/move/::1796655257
+slime_move_01.png::CompressedTexture2D::6072654054228460387::1796655257::1796655283::1::::<><><>0<>0<>a6dd068dc4ca832915d2a4cdb86f4369<>res://.godot/imported/slime_move_01.png-93cb7b4076edd196ffaaa8fe4a88905f.ctex::
+slime_move_02.png::CompressedTexture2D::3532169388895100999::1796655257::1796655283::1::::<><><>0<>0<>7e2ab1962dbe9ada50593c1dba512fbf<>res://.godot/imported/slime_move_02.png-8604576a249ef8a454cd71d14409a212.ctex::
+slime_move_03.png::CompressedTexture2D::6695661549692869447::1796655257::1796655283::1::::<><><>0<>0<>ed40683e02614d9af4b7f4732ecd7952<>res://.godot/imported/slime_move_03.png-320aeb7074dc2e003046ad0dd7bcd9ed.ctex::
+slime_move_04.png::CompressedTexture2D::8512717733160028696::1796655257::1796655283::1::::<><><>0<>0<>5943bc5f053eaa7fc301abf83b93c46b<>res://.godot/imported/slime_move_04.png-5b8697ee3aff314f3b12a837cceaab2f.ctex::
+slime_move_05.png::CompressedTexture2D::4586544046075031451::1796655257::1796655283::1::::<><><>0<>0<>c076bca3a2a3d64ef0b7d90aa4aa22d4<>res://.godot/imported/slime_move_05.png-8153cb2a7e0b9af7aeb729c2f5f2da1d.ctex::
+slime_move_06.png::CompressedTexture2D::2031896645762859450::1796655257::1796655283::1::::<><><>0<>0<>50b958e8d775f92a7a3d4957582e9876<>res://.godot/imported/slime_move_06.png-e0bbcb8750857623f342e89848bbf064.ctex::
 ::res://Personagens/Sky/::1796653213
 sky_spritesheet_grid.png::CompressedTexture2D::993277560395062782::1796652984::1796653213::1::::<><><>0<>0<>a169df8a79c66fcb26d298f65ed127e6<>res://.godot/imported/sky_spritesheet_grid.png-385f6e1b697d3885963e989d4bffde2e.ctex::
 ::res://Personagens/Sky/scene/::1796652984

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://xsag71mlcyko"
-path="res://.godot/imported/slime_idle_02.png-b76517df77d5765954de7d6b97e995e9.ctex"
+path="res://.godot/imported/slime_idle_02.png-aab0107e3e7cc1842bd42192d35e0e38.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://slime/idle/slime_idle_02.png"
-dest_files=["res://.godot/imported/slime_idle_02.png-b76517df77d5765954de7d6b97e995e9.ctex"]
+source_file="res://Personagens/Npcs/slime/idle/slime_idle_02.png"
+dest_files=["res://.godot/imported/slime_idle_02.png-aab0107e3e7cc1842bd42192d35e0e38.ctex"]
 
 [params]
 

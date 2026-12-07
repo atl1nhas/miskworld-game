@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b6l0yffcc2kwp"
-path="res://.godot/imported/slime_move_05.png-668f992418b34a15eeeba6b3bda9d446.ctex"
+path="res://.godot/imported/slime_move_05.png-8153cb2a7e0b9af7aeb729c2f5f2da1d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://slime/move/slime_move_05.png"
-dest_files=["res://.godot/imported/slime_move_05.png-668f992418b34a15eeeba6b3bda9d446.ctex"]
+source_file="res://Personagens/Npcs/slime/move/slime_move_05.png"
+dest_files=["res://.godot/imported/slime_move_05.png-8153cb2a7e0b9af7aeb729c2f5f2da1d.ctex"]
 
 [params]
 

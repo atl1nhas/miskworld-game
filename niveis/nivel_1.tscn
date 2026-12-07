@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://ctnsvoyj2po2p" path="res://Personagens/Npcs/Esqueleto/esqueleto.tscn" id="2"]
 [ext_resource type="Script" uid="uid://dbck73ne6koop" path="res://niveis/camera_2d.gd" id="3_d62oh"]
 [ext_resource type="PackedScene" uid="uid://b8pgrqcub2f00" path="res://timer.tscn" id="5_xnv61"]
+[ext_resource type="PackedScene" uid="uid://bp6wdplneiynb" path="res://Personagens/Npcs/slime.tscn" id="6_g76ev"]
 
 [sub_resource type="RectangleShape2D" id="chao"]
 size = Vector2(1400, 60)
@@ -43,3 +44,7 @@ target = NodePath("../Sky")
 
 [node name="timer" parent="Camera2D" unique_id=584174954 instance=ExtResource("5_xnv61")]
 position = Vector2(-576, -324)
+
+[node name="EmberSlime" parent="Camera2D" unique_id=126382294 instance=ExtResource("6_g76ev")]
+position = Vector2(316.99997, 95.99999)
+scale = Vector2(5, 5)

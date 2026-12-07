@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bljwwjc0jds1a"
-path="res://.godot/imported/slime_hurt_01.png-5277af94cf98e332de22d382f511b16f.ctex"
+path="res://.godot/imported/slime_hurt_01.png-66c25735b45dcce86e206f084d73d550.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://slime/hurt/slime_hurt_01.png"
-dest_files=["res://.godot/imported/slime_hurt_01.png-5277af94cf98e332de22d382f511b16f.ctex"]
+source_file="res://Personagens/Npcs/slime/hurt/slime_hurt_01.png"
+dest_files=["res://.godot/imported/slime_hurt_01.png-66c25735b45dcce86e206f084d73d550.ctex"]
 
 [params]
 
