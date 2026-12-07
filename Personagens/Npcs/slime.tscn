@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bp6wdplneiynb"]
+
+[ext_resource type="SpriteFrames" uid="uid://ctjjwgii4stdh" path="res://slime_frames.tres" id="1_2d52u"]
+[ext_resource type="Script" uid="uid://bpcf5s2brkbj2" path="res://slime.gd" id="1_5jc4t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lgngo"]
+size = Vector2(17, 15)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ddn70"]
+radius = 14.0
+
+[node name="EmberSlime" type="CharacterBody2D" unique_id=126382294]
+texture_filter = 1
+collision_layer = 4
+script = ExtResource("1_5jc4t")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1803777168]
+sprite_frames = ExtResource("1_2d52u")
+animation = &"idle"
+frame_progress = 0.8335792
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=17496241]
+position = Vector2(0, 17)
+shape = SubResource("RectangleShape2D_lgngo")
+
+[node name="AreaDano" type="Area2D" parent="." unique_id=175279771]
+visibility_layer = 2
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaDano" unique_id=498889181]
+position = Vector2(1, 16)
+shape = SubResource("CircleShape2D_ddn70")
+
+[connection signal="body_entered" from="AreaDano" to="." method="_on_area_dano_body_entered"]
