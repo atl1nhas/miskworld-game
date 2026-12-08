@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://bx4l8x0y5ewh1"]
+[gd_scene format=3 uid="uid://bc2wowag6nmmr"]
 
 [ext_resource type="PackedScene" uid="uid://djq74tywrn3l1" path="res://Personagens/Sky/scene/sky.tscn" id="1"]
 [ext_resource type="PackedScene" uid="uid://bnv0amdq1ikhy" path="res://niveis/hud.tscn" id="1_gf8es"]
