@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://dqq21ajwr203p"]
 
-[ext_resource type="Texture2D" uid="uid://bdpipmb46orx6" path="res://assets/Nivel1/Background/fundo.jpg" id="1_crycw"]
-[ext_resource type="Texture2D" uid="uid://ikka6kri8erb" path="res://assets/Nivel1/Chao/chao.png" id="2_i2041"]
-[ext_resource type="Texture2D" uid="uid://cd10ska1x544t" path="res://assets/Nivel1/Background/fundo2.jpg" id="2_xy4tn"]
-[ext_resource type="Texture2D" uid="uid://cq5f4y8iosf06" path="res://assets/Nivel1/Background/fundo3.jpg" id="3_usj0q"]
-[ext_resource type="Texture2D" uid="uid://dq8v406sujb6o" path="res://assets/Nivel1/Plataformas/plataforma3.png" id="3_xy4tn"]
-[ext_resource type="Texture2D" uid="uid://bh32hjul6ormg" path="res://assets/Nivel1/Plataformas/plataforma2_editado.png" id="4_usj0q"]
-[ext_resource type="Texture2D" uid="uid://m4xgi6aprcfe" path="res://assets/Nivel1/Plataformas/plataforma1_editado.png" id="5_5j5gb"]
-[ext_resource type="Texture2D" uid="uid://if175i4usdq6" path="res://assets/Nivel1/Decoracao/espinhos.png" id="6_mx85b"]
+[ext_resource type="Texture2D" uid="uid://bdpipmb46orx6" path="res://assets/Nivel2/Background/fundo.jpg" id="1_crycw"]
+[ext_resource type="Texture2D" uid="uid://ikka6kri8erb" path="res://assets/Nivel2/Chao/chao.png" id="2_i2041"]
+[ext_resource type="Texture2D" uid="uid://cd10ska1x544t" path="res://assets/Nivel2/Background/fundo2.jpg" id="2_xy4tn"]
+[ext_resource type="Texture2D" uid="uid://cq5f4y8iosf06" path="res://assets/Nivel2/Background/fundo3.jpg" id="3_usj0q"]
+[ext_resource type="Texture2D" uid="uid://dq8v406sujb6o" path="res://assets/Nivel2/Plataformas/plataforma3.png" id="3_xy4tn"]
+[ext_resource type="Texture2D" uid="uid://bh32hjul6ormg" path="res://assets/Nivel2/Plataformas/plataforma2_editado.png" id="4_usj0q"]
+[ext_resource type="Texture2D" uid="uid://m4xgi6aprcfe" path="res://assets/Nivel2/Plataformas/plataforma1_editado.png" id="5_5j5gb"]
+[ext_resource type="Texture2D" uid="uid://if175i4usdq6" path="res://assets/Nivel2/Decoracao/espinhos.png" id="6_mx85b"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_crycw"]
 load_path = "res://.godot/imported/chao.png-cfb136517fcf49f61abcc7ebbe5642c2.ctex"
@@ -217,7 +217,7 @@ scale = Vector2(0.3847656, 0.22558592)
 texture = ExtResource("6_mx85b")
 
 [node name="espinho2" type="Sprite2D" parent="Cenario/Obstaculos" unique_id=1768181888]
-position = Vector2(-168, 340)
+position = Vector2(-168, 363.00003)
 scale = Vector2(0.42382813, 0.28906253)
 texture = ExtResource("6_mx85b")
 
