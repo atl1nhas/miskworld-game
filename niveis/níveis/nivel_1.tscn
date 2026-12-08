@@ -1,18 +1,24 @@
 [gd_scene format=3 uid="uid://bnk0fntv5vsi3"]
 
-[ext_resource type="Texture2D" uid="uid://da5p6lyyrfgvi" path="res://assets/Nivel 1/Backgrounds/fundo1.jpg" id="1_m2gv8"]
-[ext_resource type="Texture2D" uid="uid://bcohcung3230h" path="res://assets/Nivel 1/Backgrounds/fundo2.jpg" id="2_320mp"]
-[ext_resource type="Texture2D" uid="uid://bl6xe3tuvwtah" path="res://assets/Nivel 1/Backgrounds/fundo3.jpg" id="3_kd3qp"]
-[ext_resource type="Texture2D" uid="uid://buwx6okninqk2" path="res://assets/Nivel 1/Backgrounds/fundo4.jpg" id="4_6epq6"]
-[ext_resource type="Texture2D" uid="uid://ii35yu5rxuxe" path="res://assets/Nivel 1/plataformas/p1.png" id="5_o46bk"]
-[ext_resource type="Texture2D" uid="uid://dt8m7qym028xc" path="res://assets/Nivel 1/plataformas/p11.png" id="6_50uyw"]
-[ext_resource type="Texture2D" uid="uid://wdvox7rjg61r" path="res://assets/Nivel 1/plataformas/p15.png" id="7_fnctx"]
-[ext_resource type="Texture2D" uid="uid://bpl3e73d5tinh" path="res://assets/Nivel 1/plataformas/p10.png" id="8_1t0n7"]
-[ext_resource type="Texture2D" uid="uid://cn0u4ohdihiir" path="res://assets/Nivel 1/plataformas/p12.png" id="9_3im4l"]
-[ext_resource type="Texture2D" uid="uid://baftxxc6xq2cc" path="res://assets/Nivel 1/plataformas/p8.png" id="10_2n6wq"]
-[ext_resource type="Texture2D" uid="uid://c4stdiw4fhndt" path="res://assets/Nivel 1/plataformas/p13.png" id="11_7h30g"]
-[ext_resource type="Texture2D" uid="uid://l5mhjidvpqx5" path="res://assets/Nivel 1/plataformas/p14.png" id="12_3rqyh"]
-[ext_resource type="Texture2D" uid="uid://crj4x33dq78df" path="res://assets/Nivel 1/plataformas/p7.png" id="13_p7e7r"]
+[ext_resource type="Texture2D" uid="uid://da5p6lyyrfgvi" path="res://niveis/níveis/assets/Nivel 1/Backgrounds/fundo1.jpg" id="1_m2gv8"]
+[ext_resource type="Texture2D" uid="uid://bcohcung3230h" path="res://niveis/níveis/assets/Nivel 1/Backgrounds/fundo2.jpg" id="2_320mp"]
+[ext_resource type="Texture2D" uid="uid://bl6xe3tuvwtah" path="res://niveis/níveis/assets/Nivel 1/Backgrounds/fundo3.jpg" id="3_kd3qp"]
+[ext_resource type="Texture2D" uid="uid://buwx6okninqk2" path="res://niveis/níveis/assets/Nivel 1/Backgrounds/fundo4.jpg" id="4_6epq6"]
+[ext_resource type="Texture2D" uid="uid://ii35yu5rxuxe" path="res://niveis/níveis/assets/Nivel 1/plataformas/p1.png" id="5_o46bk"]
+[ext_resource type="Texture2D" uid="uid://dt8m7qym028xc" path="res://niveis/níveis/assets/Nivel 1/plataformas/p11.png" id="6_50uyw"]
+[ext_resource type="Texture2D" uid="uid://wdvox7rjg61r" path="res://niveis/níveis/assets/Nivel 1/plataformas/p15.png" id="7_fnctx"]
+[ext_resource type="Texture2D" uid="uid://bpl3e73d5tinh" path="res://niveis/níveis/assets/Nivel 1/plataformas/p10.png" id="8_1t0n7"]
+[ext_resource type="Texture2D" uid="uid://cn0u4ohdihiir" path="res://niveis/níveis/assets/Nivel 1/plataformas/p12.png" id="9_3im4l"]
+[ext_resource type="Texture2D" uid="uid://baftxxc6xq2cc" path="res://niveis/níveis/assets/Nivel 1/plataformas/p8.png" id="10_2n6wq"]
+[ext_resource type="Texture2D" uid="uid://c4stdiw4fhndt" path="res://niveis/níveis/assets/Nivel 1/plataformas/p13.png" id="11_7h30g"]
+[ext_resource type="Texture2D" uid="uid://l5mhjidvpqx5" path="res://niveis/níveis/assets/Nivel 1/plataformas/p14.png" id="12_3rqyh"]
+[ext_resource type="Texture2D" uid="uid://crj4x33dq78df" path="res://niveis/níveis/assets/Nivel 1/plataformas/p7.png" id="13_p7e7r"]
+[ext_resource type="PackedScene" uid="uid://bnv0amdq1ikhy" path="res://niveis/hud.tscn" id="14_v2vxo"]
+[ext_resource type="Script" uid="uid://dbck73ne6koop" path="res://niveis/camera_2d.gd" id="15_kjctg"]
+[ext_resource type="PackedScene" uid="uid://b8pgrqcub2f00" path="res://timer.tscn" id="16_ff7n3"]
+[ext_resource type="PackedScene" uid="uid://bp6wdplneiynb" path="res://Personagens/Npcs/slime.tscn" id="17_falo8"]
+[ext_resource type="PackedScene" uid="uid://djq74tywrn3l1" path="res://Personagens/Sky/scene/sky.tscn" id="18_cmtk2"]
+[ext_resource type="PackedScene" uid="uid://ctnsvoyj2po2p" path="res://Personagens/Npcs/Esqueleto/esqueleto.tscn" id="19_mxnq2"]
 
 [sub_resource type="Gradient" id="Gradient_ls2kf"]
 offsets = PackedFloat32Array(0, 0.9962406)
@@ -92,6 +98,12 @@ gravity = Vector3(0, 0, 0)
 scale_min = 0.29999998
 scale_max = 0.79999995
 color = Color(0.65882355, 0.4745098, 1, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v2vxo"]
+size = Vector2(279.2, 8.200001)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_86ap7"]
+size = Vector2(46.200012, 5.133333)
 
 [node name="Nivel 1" type="Node2D" unique_id=773381630]
 
@@ -414,3 +426,44 @@ randomness = 1.0
 process_material = SubResource("ParticleProcessMaterial_aa6ia")
 
 [node name="Obstaculos" type="Node2D" parent="." unique_id=2008698821]
+
+[node name="HUD" parent="." unique_id=1922965063 instance=ExtResource("14_v2vxo")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2119686288 node_paths=PackedStringArray("target")]
+position = Vector2(576, 324)
+zoom = Vector2(0.8, 0.8)
+script = ExtResource("15_kjctg")
+target = NodePath("../Node2D/Sky")
+
+[node name="timer" parent="Camera2D" unique_id=584174954 instance=ExtResource("16_ff7n3")]
+position = Vector2(-576, -324)
+
+[node name="Node2D" type="Node2D" parent="." unique_id=811598348]
+
+[node name="EmberSlime" parent="Node2D" unique_id=126382294 instance=ExtResource("17_falo8")]
+position = Vector2(267.00006, 386)
+scale = Vector2(5, 5)
+
+[node name="Sky" parent="Node2D" unique_id=111026711 instance=ExtResource("18_cmtk2")]
+position = Vector2(-37, 422)
+
+[node name="Esqueleto" parent="Node2D" unique_id=1616113235 instance=ExtResource("19_mxnq2")]
+position = Vector2(1072, 436)
+scale = Vector2(1, 1)
+
+[node name="Chao" type="StaticBody2D" parent="." unique_id=1611920044]
+position = Vector2(576, 590)
+scale = Vector2(5, 15)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chao" unique_id=1284813128]
+position = Vector2(-19.400017, 1.7000008)
+shape = SubResource("RectangleShape2D_v2vxo")
+
+[node name="Chao2" type="StaticBody2D" parent="." unique_id=361785974]
+position = Vector2(576, 590)
+scale = Vector2(5, 15)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chao2" unique_id=1184346993]
+position = Vector2(141.9, -10.900003)
+shape = SubResource("RectangleShape2D_86ap7")
+one_way_collision = true

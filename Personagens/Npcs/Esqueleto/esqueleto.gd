@@ -23,7 +23,7 @@ func _physics_process(delta):
 		velocity.y += gravidade * delta
 
 	# Sky morta (ou inexistente): para tudo e não ataca mais
-	if jogador == null or jogador.esta_morta:
+	if jogador == null or jogador.esta_morto:
 		velocity.x = 0
 		colisao_espada.set_deferred("disabled", true)
 		animacao.play("idle")

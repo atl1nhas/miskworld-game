@@ -1,4 +1,3 @@
-
 extends CharacterBody2D
 
 @onready var animacao = $AnimatedSprite2D
@@ -7,71 +6,74 @@ extends CharacterBody2D
 @export var velocidade = 100.0
 @export var alcance_visao = 300.0
 @export var distancia_ataque = 40.0
+
 @export var dano = 10
+@export var intervalo_dano = 1.0
+@export var vida = 100
 
 var gravidade = 980.0
 var jogador = null
-var jogador_em_contato = null
-var tempo_para_dano = 0.0
+var tempo_dano = 0.0
 
 
 func _ready():
-	jogador = get_tree().get_first_node_in_group("player")
 	animacao.play("idle")
-
-	area_dano.body_entered.connect(_on_area_dano_body_entered)
-	area_dano.body_exited.connect(_on_area_dano_body_exited)
 
 
 func _physics_process(delta):
-
+	# Gravidade
 	if not is_on_floor():
 		velocity.y += gravidade * delta
 
-	# Causa dano enquanto o Player estiver encostando
-	if jogador_em_contato != null:
-		tempo_para_dano -= delta
+	# Procura o Player caso ainda não tenha encontrado
+	if jogador == null:
+		jogador = get_tree().get_first_node_in_group("player")
 
-		if tempo_para_dano <= 0:
-			jogador_em_contato.receber_dano(dano)
-			tempo_para_dano = 1.0
-
+	# Perseguição do Player
 	if jogador == null:
 		velocity.x = 0
 		animacao.play("idle")
-		move_and_slide()
-		return
+	else:
+		var diferenca = jogador.global_position.x - global_position.x
+		var distancia = abs(diferenca) # só a distância horizontal, igual ao esqueleto
 
-	var diferenca = jogador.global_position.x - global_position.x
-	var distancia = global_position.distance_to(jogador.global_position)
+		if distancia > alcance_visao:
+			velocity.x = 0
+			animacao.play("idle")
 
-	if distancia > alcance_visao:
-		velocity.x = 0
-		animacao.play("idle")
-
-	elif distancia <= distancia_ataque:
-		velocity.x = 0
-		animacao.flip_h = diferenca < 0
-
-		if animacao.animation != "attack":
+		elif distancia <= distancia_ataque:
+			velocity.x = 0
+			animacao.flip_h = diferenca < 0
 			animacao.play("attack")
 
-	else:
-		var direcao = sign(diferenca)
-		velocity.x = direcao * velocidade
-		animacao.flip_h = direcao < 0
-		animacao.play("move")
+		else:
+			var direcao = sign(diferenca)
+			velocity.x = direcao * velocidade
+			animacao.flip_h = direcao < 0
+			animacao.play("move")
 
 	move_and_slide()
+	verificar_dano(delta)
 
 
-func _on_area_dano_body_entered(body):
-	print("Colisão detectada com: ", body.name)
+func verificar_dano(delta):
+	for corpo in area_dano.get_overlapping_bodies():
+		if corpo.is_in_group("player"):
+			tempo_dano -= delta
 
-	if body.is_in_group("player"):
-		print("PLAYER ENCONTRADO!")
-		body.receber_dano(10)
+			if tempo_dano <= 0:
+				corpo.receber_dano(dano)
+				tempo_dano = intervalo_dano
 
-func _on_area_dano_body_exited(body):
-	if body == jogador_em_contato:
-		jogador_em_contato = null
+			return
+
+	# Player fora da hitbox: reinicia o contador
+	tempo_dano = 0.0
+
+
+func receber_dano(quantidade: int):
+	vida -= quantidade
+	print(name, " recebeu ", quantidade, " de dano. Vida: ", vida)
+
+	if vida <= 0:
+		queue_free()

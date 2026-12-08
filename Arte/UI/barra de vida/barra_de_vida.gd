@@ -1,56 +1,76 @@
 extends TextureProgressBar
 
-@export var textura_normal: Texture2D   # retrato2 (de óculos)
-@export var textura_dano: Texture2D     # retrato1 (olho fechado, fundo vermelho)
+@export var vida_maxima: float = 100.0
+@export var textura_normal: Texture2D
+@export var textura_dano: Texture2D
 @export var duracao_dano: float = 0.4
-
-# Parte visível da barra dentro do PNG (em pixels). Ajuste se precisar.
+## Pixel da textura onde a barra começa e termina
 @export var barra_inicio_px: float = 148.0
 @export var barra_fim_px: float = 628.0
 
-var _vida_maxima: float = 100.0
 var _vida_atual: float = 100.0
 var _vida_exibida: float = 100.0
-var _id_dano := 0
+var _id_dano: int = 0
+var _tween: Tween
+
 
 func _ready() -> void:
-	texture_over = textura_normal
-	max_value = 100
-	_definir_exibicao(_vida_maxima)
+	add_to_group("barra_vida")
+	_vida_atual = vida_maxima
 
-	await get_tree().process_frame
-	var jogador = get_tree().get_first_node_in_group("player")
-	if jogador:
-		_vida_maxima = jogador.vida_maxima
-		_vida_atual = jogador.vida_atual
-		_definir_exibicao(_vida_atual)
-		jogador.vida_mudou.connect(set_vida)
+	# Se "Textura Normal" ficou vazia no Inspetor, usa a textura que já está
+	# na barra. Sem isso, depois do primeiro dano a barra trocava de volta
+	# para null e SUMIA (parecendo vida zerada).
+	if textura_normal == null:
+		textura_normal = texture_progress
+	else:
+		texture_progress = textura_normal
 
-func set_vida(nova_vida: float) -> void:
-	var tomou_dano := nova_vida < _vida_atual
-	_vida_atual = nova_vida
+	if texture_progress == null:
+		push_error("Barra de vida: nenhuma textura! Preencha 'Textura Normal' (ou 'Texture Progress') no Inspetor.")
+		return
 
-	var tween := create_tween()
-	tween.tween_method(_definir_exibicao, _vida_exibida, nova_vida, 0.25)
+	min_value = 0.0
+	max_value = texture_progress.get_width()
+	step = 0.1
 
-	if tomou_dano:
-		_mostrar_dano(nova_vida <= 0.0)
+	if barra_fim_px > max_value or barra_inicio_px >= barra_fim_px:
+		push_warning("Barra de vida: barra_inicio_px/barra_fim_px (%s/%s) não batem com a largura da textura (%s)." % [barra_inicio_px, barra_fim_px, max_value])
 
-# Converte vida real (0..vida_maxima) para o value que preenche só a área visível.
+	_definir_exibicao(_vida_atual)
+	print("Barra pronta | vida: ", _vida_atual, "/", vida_maxima, " | value: ", value, "/", max_value)
+
+
+func tomar_dano(quantidade: float) -> void:
+	if _vida_atual <= 0:
+		return
+
+	_vida_atual = maxf(_vida_atual - quantidade, 0.0)
+	print("Vida restante: ", _vida_atual)
+
+	# Cancela a animação anterior pra duas não brigarem se levar dois golpes seguidos
+	if _tween and _tween.is_valid():
+		_tween.kill()
+	_tween = create_tween()
+	_tween.tween_method(_definir_exibicao, _vida_exibida, _vida_atual, 0.25)
+	_mostrar_dano()
+
+	if _vida_atual <= 0:
+		get_tree().call_group("player", "morrer")
+
+
 func _definir_exibicao(vida: float) -> void:
 	_vida_exibida = vida
-	var t := clampf(vida / _vida_maxima, 0.0, 1.0)
-	var largura := float(texture_progress.get_width())
-	var px := barra_inicio_px + t * (barra_fim_px - barra_inicio_px)
-	value = px / largura * max_value
-	tint_progress = Color.from_hsv(t * 0.33, 0.8, 0.9)
+	var proporcao := clampf(vida / vida_maxima, 0.0, 1.0)
+	value = lerpf(barra_inicio_px, barra_fim_px, proporcao)
 
-func _mostrar_dano(morreu: bool) -> void:
+
+func _mostrar_dano() -> void:
+	if textura_dano == null or textura_normal == null:
+		return
 	_id_dano += 1
 	var meu_id := _id_dano
-	texture_over = textura_dano
-	if morreu:
-		return
+	texture_progress = textura_dano
 	await get_tree().create_timer(duracao_dano).timeout
 	if meu_id == _id_dano:
-		texture_over = textura_normal
+		texture_progress = textura_normal

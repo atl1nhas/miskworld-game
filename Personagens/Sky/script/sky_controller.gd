@@ -1,68 +1,91 @@
 extends CharacterBody2D
 
-signal vida_mudou(nova_vida: float)
+@onready var sprite: Sprite2D = $Sprite2D
+@onready var anim: AnimationPlayer = $anim
 
-@export var move_speed = 200.0
-@export var deceleration = 0.1
-@export var jump_force = 500.0
-@export var vida_maxima = 100
+const VELOCIDADE = 200.0
+const GRAVIDADE = 980.0
+const PROJETIL = preload("res://projetil.tscn")
 
-var vida_atual = 0
-var esta_morta = false
+var esta_morto = false
+var direcao_olhando = 1
 
 
-func _ready() -> void:
-	vida_atual = vida_maxima
+func _enter_tree():
+	# _enter_tree roda ANTES de qualquer _ready da cena.
+	# Assim o esqueleto (que procura o player no _ready dele)
+	# sempre encontra a Sky, não importa a ordem dos nós na árvore.
 	add_to_group("player")
 
-func _physics_process(delta: float) -> void:
-	if not is_on_floor():
-		velocity += get_gravity() * delta
-	elif Input.is_action_just_pressed("ui_accept") and not esta_morta:
-		velocity.y = -jump_force
 
-	horizontal_movement()
+func _ready():
+	anim.play("idle")
+
+
+func _physics_process(delta):
+	if not is_on_floor():
+		velocity.y += GRAVIDADE * delta
+
+	if esta_morto:
+		velocity.x = 0
+		move_and_slide()
+		return # não troca a animação: a "die" continua tocando
+
+	var direcao = Input.get_axis("ui_left", "ui_right")
+	velocity.x = direcao * VELOCIDADE
+
+	if direcao != 0:
+		direcao_olhando = sign(direcao)
+		sprite.flip_h = direcao < 0
+
+	# Disparar com Espaço
+	if Input.is_action_just_pressed("ui_accept"):
+		atirar()
+
 	move_and_slide()
-	set_animations()
+	atualizar_animacao()
 
-func horizontal_movement():
-	var movement = 0.0 if esta_morta else Input.get_axis("ui_left", "ui_right")
-	if movement:
-		velocity.x = movement * move_speed
-		$Sprite2D.flip_h = movement < 0
-	else:
-		velocity.x = move_toward(velocity.x, 0, move_speed * deceleration)
 
-func set_animations():
-	if esta_morta:
-		if $anim.current_animation != "die":
-			$anim.play("die")
-		return
+func atualizar_animacao():
+	# Chamado DEPOIS do move_and_slide: se a Sky bater numa parede,
+	# velocity.x vira 0 e ela volta pro idle em vez de "andar parada".
 	if not is_on_floor():
-		$anim.play("jump" if velocity.y < 0 else "fall")
-	elif velocity.x != 0:
-		$anim.play("move")
+		anim.play("fall")
+	elif abs(velocity.x) > 1.0:
+		anim.play("move")
 	else:
-		$anim.play("idle")
+		anim.play("idle")
+	# Obs.: play() com a mesma animação que já está tocando NÃO reinicia ela,
+	# então dá pra chamar todo frame sem problema.
+
+
+func atirar():
+	var novo_projetil = PROJETIL.instantiate()
+	novo_projetil.direcao = Vector2(direcao_olhando, 0)
+	get_tree().current_scene.add_child(novo_projetil)
+	novo_projetil.global_position = global_position + Vector2(direcao_olhando * 30, -5)
+
 
 func receber_dano(quantidade: int):
-	if esta_morta:
+	if esta_morto:
 		return
-	vida_atual = max(vida_atual - quantidade, 0)
-	vida_mudou.emit(vida_atual)
 
-	var camera = get_tree().get_first_node_in_group("camera")
-	if camera and camera.has_signal("camera_add_trauma"):
-		camera.camera_add_trauma.emit(0.5)
-
-	print("Sky tomou ", quantidade, " de dano! Vida: ", vida_atual)
-
-	if vida_atual <= 0:
-		esta_morta = true   # marca a morte já, antes de qualquer await
-		await get_tree().create_timer(1.5).timeout
-		get_tree().reload_current_scene()
-		return
+	# A vida é controlada pela barra
+	get_tree().call_group("barra_vida", "tomar_dano", quantidade)
+	get_tree().call_group("camera", "_add_trauma", 0.5)
 
 	modulate = Color(1, 0.3, 0.3)
 	await get_tree().create_timer(0.15).timeout
 	modulate = Color(1, 1, 1)
+
+
+func morrer():
+	if esta_morto:
+		return
+	esta_morto = true
+	print("Player morreu!")
+
+	anim.play("die")
+	# Espera a animação de morte terminar inteira antes de recarregar
+	await anim.animation_finished
+	get_tree().reload_current_scene()

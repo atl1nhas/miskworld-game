@@ -8,6 +8,11 @@ signal camera_add_trauma(amount: float)
 @export var lock_x: bool = false
 @export var lock_y: bool = false
 
+## Liga o limite de baixo da câmera
+@export var usar_limite_y: bool = true
+## Y máximo do centro da câmera (no Godot, Y maior = mais para baixo)
+@export var limite_y_max: float = 300.0
+
 ## Tremor máximo em pixels com trauma cheio
 @export var max_shake: float = 24.0
 ## Quão rápido o trauma volta a 0
@@ -38,6 +43,9 @@ func _seguir_alvo(delta: float) -> void:
 		new_position.x = global_position.x
 	if lock_y:
 		new_position.y = global_position.y
+	# Impede a câmera de descer além do limite
+	if usar_limite_y:
+		new_position.y = minf(new_position.y, limite_y_max)
 	global_position = lerp(global_position, new_position, speed * delta)
 
 func _tremer(delta: float) -> void:
