@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://if175i4usdq6"
-path="res://.godot/imported/espinhos.png-99074ec75b209bb70f8a0d3a415469f4.ctex"
+path="res://.godot/imported/espinhos.png-165dd0c2e04035f75ea9a19270159175.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Nivel2/Decoracao/espinhos.png"
-dest_files=["res://.godot/imported/espinhos.png-99074ec75b209bb70f8a0d3a415469f4.ctex"]
+source_file="res://niveis/níveis/assets/Nivel2/Decoracao/espinhos.png"
+dest_files=["res://.godot/imported/espinhos.png-165dd0c2e04035f75ea9a19270159175.ctex"]
 
 [params]
 

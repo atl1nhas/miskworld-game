@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c1mq0uvrex3u5"
-path="res://.godot/imported/p3.png-cc13974e80cb637632ce66b40a494e03.ctex"
+path="res://.godot/imported/p3.png-914f828c30fa74cf58346c47d0d2f316.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Nivel 1/plataformas/p3.png"
-dest_files=["res://.godot/imported/p3.png-cc13974e80cb637632ce66b40a494e03.ctex"]
+source_file="res://niveis/níveis/assets/Nivel 1/plataformas/p3.png"
+dest_files=["res://.godot/imported/p3.png-914f828c30fa74cf58346c47d0d2f316.ctex"]
 
 [params]
 

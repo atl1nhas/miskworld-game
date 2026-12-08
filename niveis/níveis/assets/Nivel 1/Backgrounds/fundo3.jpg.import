@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bl6xe3tuvwtah"
-path="res://.godot/imported/fundo3.jpg-0a0d8f2dbabd93a68635842e389e38c9.ctex"
+path="res://.godot/imported/fundo3.jpg-ebc60967c2ba3b3b728c48a45e2fa922.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Nivel 1/Backgrounds/fundo3.jpg"
-dest_files=["res://.godot/imported/fundo3.jpg-0a0d8f2dbabd93a68635842e389e38c9.ctex"]
+source_file="res://niveis/níveis/assets/Nivel 1/Backgrounds/fundo3.jpg"
+dest_files=["res://.godot/imported/fundo3.jpg-ebc60967c2ba3b3b728c48a45e2fa922.ctex"]
 
 [params]
 

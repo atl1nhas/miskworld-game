@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://22rfjhau8w5e"
-path="res://.godot/imported/chao.jpg-8c1f2c056889c32ea9bb6b51153049e6.ctex"
+path="res://.godot/imported/chao.jpg-70307b7731cff1ff543f061114627aaa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Nivel 2/chao/chao.jpg"
-dest_files=["res://.godot/imported/chao.jpg-8c1f2c056889c32ea9bb6b51153049e6.ctex"]
+source_file="res://niveis/níveis/assets/Nivel 2/chao/chao.jpg"
+dest_files=["res://.godot/imported/chao.jpg-70307b7731cff1ff543f061114627aaa.ctex"]
 
 [params]
 
