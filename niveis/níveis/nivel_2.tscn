@@ -8,6 +8,26 @@
 [ext_resource type="Texture2D" uid="uid://bh32hjul6ormg" path="res://niveis/níveis/assets/Nivel2/Plataformas/plataforma2_editado.png" id="6_0p6vv"]
 [ext_resource type="Texture2D" uid="uid://m4xgi6aprcfe" path="res://niveis/níveis/assets/Nivel2/Plataformas/plataforma1_editado.png" id="7_5uoxw"]
 [ext_resource type="Texture2D" uid="uid://if175i4usdq6" path="res://niveis/níveis/assets/Nivel2/Decoracao/espinhos.png" id="8_t0by4"]
+[ext_resource type="PackedScene" uid="uid://bp6wdplneiynb" path="res://Personagens/Npcs/slime.tscn" id="9_u5vpy"]
+[ext_resource type="PackedScene" uid="uid://djq74tywrn3l1" path="res://Personagens/Sky/scene/sky.tscn" id="10_ssah5"]
+[ext_resource type="PackedScene" uid="uid://ctnsvoyj2po2p" path="res://Personagens/Npcs/Esqueleto/esqueleto.tscn" id="11_nv4oy"]
+[ext_resource type="Script" uid="uid://dbck73ne6koop" path="res://niveis/camera_2d.gd" id="12_nv4oy"]
+[ext_resource type="PackedScene" uid="uid://b8pgrqcub2f00" path="res://timer.tscn" id="13_ixcj5"]
+[ext_resource type="PackedScene" uid="uid://5in4yjdx3a7k" path="res://Arte/portal/portal.tscn" id="14_ixcj5"]
+[ext_resource type="PackedScene" uid="uid://c3a3strtr3cuj" path="res://Arte/itens/pocao.tscn" id="15_3djnq"]
+[ext_resource type="PackedScene" uid="uid://bnv0amdq1ikhy" path="res://niveis/hud.tscn" id="18_1cdq8"]
+[ext_resource type="Script" uid="uid://dfa24e8dsexu7" path="res://niveis/níveis/assets/Nivel3/zona_de_morte.gd" id="19_ui71b"]
+[ext_resource type="AudioStream" uid="uid://c6ow2moi27wmx" path="res://Audio/musica_fase.mp3" id="23_musica"]
+[ext_resource type="Script" uid="uid://fsv85nx5df8q" path="res://niveis/musica_fase.gd" id="25_music_script"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nv4oy"]
+size = Vector2(211.00006, 8.200001)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_auodq"]
+size = Vector2(299.75, 130)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7fmvd"]
+size = Vector2(398, 161)
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_crycw"]
 
@@ -62,61 +82,86 @@ spread = 180.0
 initial_velocity_max = 8.0
 gravity = Vector3(0, -2, 0)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_x6e5h"]
-size = Vector2(210.5, 50)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fx24a"]
+size = Vector2(1671.5, 168)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_aa6ia"]
-size = Vector2(154.5, 43)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jg0u2"]
+size = Vector2(1050, 300)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_pq7v2"]
-size = Vector2(130.5, 31)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wof2h"]
+size = Vector2(144.5, 123.5)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_jldop"]
-size = Vector2(1044.5, 50)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mij16"]
+size = Vector2(496, 148)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_tyvxn"]
-size = Vector2(383.5, 62.5)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_wheth"]
-size = Vector2(366, 66)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_064cr"]
-size = Vector2(389.75, 62)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_3p2yv"]
-size = Vector2(374, 60.5)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_2gmfi"]
-size = Vector2(1050.5, 75)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_l73k2"]
-size = Vector2(161.5, 68)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_sikd7"]
-size = Vector2(146.5, 63)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_bvod8"]
-size = Vector2(132, 62.5)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_05s5m"]
-size = Vector2(349, 64)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_whyow"]
-size = Vector2(482.25, 78)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_mkpk3"]
-size = Vector2(372.25, 82)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_atc7o"]
-size = Vector2(302.25, 67)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_s3tr5"]
-size = Vector2(1678.5, 78.5)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_tbxup"]
-size = Vector2(136.5, 62)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8wl5l"]
+size = Vector2(8959.75, 999)
 
 [node name="Nivel2" type="Node2D" unique_id=68385128]
+script = ExtResource("25_music_script")
+
+[node name="MusicaFase" type="AudioStreamPlayer" parent="." unique_id=2069882446]
+stream = ExtResource("23_musica")
+volume_db = -8.0
+
+[node name="Node2D2" type="Node2D" parent="." unique_id=816891197]
+
+[node name="Chao" type="StaticBody2D" parent="Node2D2" unique_id=615925749]
+position = Vector2(-2111, 590)
+scale = Vector2(5, 15)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D2/Chao" unique_id=2089791615]
+position = Vector2(421.90002, -5.4000015)
+shape = SubResource("RectangleShape2D_nv4oy")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Node2D2" unique_id=1687783909]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D2/StaticBody2D" unique_id=1572767664]
+position = Vector2(661.25, 254)
+shape = SubResource("RectangleShape2D_auodq")
+one_way_collision = true
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="Node2D2" unique_id=1391970848]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D2/StaticBody2D2" unique_id=286927024]
+position = Vector2(1134, 364)
+shape = SubResource("RectangleShape2D_7fmvd")
+one_way_collision = true
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="Node2D2" unique_id=882911534]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D2/StaticBody2D3" unique_id=414063325]
+position = Vector2(1517, 55)
+shape = SubResource("RectangleShape2D_auodq")
+one_way_collision = true
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="Node2D2" unique_id=1260540559]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D2/StaticBody2D4" unique_id=2073173995]
+position = Vector2(3497, 438)
+shape = SubResource("RectangleShape2D_auodq")
+one_way_collision = true
+
+[node name="StaticBody2D5" type="StaticBody2D" parent="Node2D2" unique_id=1057773099]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D2/StaticBody2D5" unique_id=828410208]
+position = Vector2(4420, 30)
+shape = SubResource("RectangleShape2D_auodq")
+one_way_collision = true
+
+[node name="StaticBody2D6" type="StaticBody2D" parent="Node2D2" unique_id=1622945187]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D2/StaticBody2D6" unique_id=437212063]
+position = Vector2(4690, -47)
+shape = SubResource("RectangleShape2D_auodq")
+one_way_collision = true
+
+[node name="StaticBody2D7" type="StaticBody2D" parent="Node2D2" unique_id=900290886]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D2/StaticBody2D7" unique_id=1836736362]
+position = Vector2(3546, 437)
+shape = SubResource("RectangleShape2D_auodq")
+one_way_collision = true
 
 [node name="Background" type="Parallax2D" parent="." unique_id=1580752588]
 
@@ -532,119 +577,100 @@ process_material = SubResource("ParticleProcessMaterial_x6e5h")
 [node name="LuzAmbiente" type="CanvasModulate" parent="." unique_id=8939647]
 color = Color(0.46666667, 0.44313726, 0.5568628, 1)
 
-[node name="Chaos" type="Node2D" parent="." unique_id=470344038]
+[node name="Node2D" type="Node2D" parent="." unique_id=1521992397]
 
-[node name="Chao1" type="StaticBody2D" parent="Chaos" unique_id=1454804549]
+[node name="EmberSlime" parent="Node2D" unique_id=126382294 instance=ExtResource("9_u5vpy")]
+position = Vector2(165.00006, 272)
+scale = Vector2(5, 5)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao1" unique_id=1247031368]
-position = Vector2(-1253.25, 529)
-shape = SubResource("RectangleShape2D_x6e5h")
+[node name="Sky" parent="Node2D" unique_id=111026711 instance=ExtResource("10_ssah5")]
+position = Vector2(-304, 291)
 
-[node name="Chao2" type="StaticBody2D" parent="Chaos" unique_id=1183711642]
+[node name="Esqueleto" parent="Node2D" unique_id=1616113235 instance=ExtResource("11_nv4oy")]
+position = Vector2(373, 265)
+scale = Vector2(1, 1)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao2" unique_id=140404268]
-position = Vector2(-935.25, 437)
-shape = SubResource("RectangleShape2D_aa6ia")
+[node name="EmberSlime2" parent="Node2D" unique_id=1523215795 instance=ExtResource("9_u5vpy")]
+position = Vector2(1161, 150.00003)
+scale = Vector2(5, 5)
 
-[node name="Chao3" type="StaticBody2D" parent="Chaos" unique_id=145744382]
+[node name="EmberSlime3" parent="Node2D" unique_id=396173854 instance=ExtResource("9_u5vpy")]
+position = Vector2(2195, 227.00003)
+scale = Vector2(5, 5)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao3" unique_id=1603210303]
-position = Vector2(-691.25, 558)
-shape = SubResource("RectangleShape2D_pq7v2")
+[node name="EmberSlime4" parent="Node2D" unique_id=399974671 instance=ExtResource("9_u5vpy")]
+position = Vector2(4049.9998, 80.000046)
+scale = Vector2(5, 5)
 
-[node name="Chao4" type="StaticBody2D" parent="Chaos" unique_id=1664403958]
+[node name="EmberSlime5" parent="Node2D" unique_id=1895721745 instance=ExtResource("9_u5vpy")]
+position = Vector2(5870.9995, 265.00003)
+scale = Vector2(5, 5)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao4" unique_id=261640174]
-position = Vector2(11, 469)
-shape = SubResource("RectangleShape2D_jldop")
+[node name="Camera2D" type="Camera2D" parent="." unique_id=185862275 node_paths=PackedStringArray("target")]
+position = Vector2(576, 324)
+zoom = Vector2(0.8, 0.8)
+script = ExtResource("12_nv4oy")
+target = NodePath("../Node2D/Sky")
 
-[node name="Chao5" type="StaticBody2D" parent="Chaos" unique_id=1889121057]
+[node name="timer" parent="Camera2D" unique_id=584174954 instance=ExtResource("13_ixcj5")]
+position = Vector2(-576, -324)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao5" unique_id=615567726]
-position = Vector2(-335, -283)
-shape = SubResource("RectangleShape2D_tyvxn")
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1577949713]
 
-[node name="Chao6" type="StaticBody2D" parent="Chaos" unique_id=1473903342]
-position = Vector2(-3, 55)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1282151381]
+position = Vector2(5823.25, 497)
+shape = SubResource("RectangleShape2D_fx24a")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao6" unique_id=1357387610]
-position = Vector2(672, 177)
-shape = SubResource("RectangleShape2D_wheth")
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=9728604]
 
-[node name="Chao7" type="StaticBody2D" parent="Chaos" unique_id=888142735]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1971067351]
+position = Vector2(2227, 499)
+shape = SubResource("RectangleShape2D_jg0u2")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao7" unique_id=145856226]
-position = Vector2(1134, 339)
-shape = SubResource("RectangleShape2D_064cr")
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=1370281899]
 
-[node name="Chao8" type="StaticBody2D" parent="Chaos" unique_id=985026973]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=357752639]
+position = Vector2(2849.75, 263.25)
+shape = SubResource("RectangleShape2D_wof2h")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao8" unique_id=2092215910]
-position = Vector2(1522, 38)
-shape = SubResource("RectangleShape2D_3p2yv")
-one_way_collision = true
+[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=944010555]
 
-[node name="Chao9" type="StaticBody2D" parent="Chaos" unique_id=625095263]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=1214900971]
+position = Vector2(2982, 156)
+shape = SubResource("RectangleShape2D_wof2h")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao9" unique_id=754938934]
-position = Vector2(2228.75, 406)
-shape = SubResource("RectangleShape2D_2gmfi")
+[node name="StaticBody2D5" type="StaticBody2D" parent="." unique_id=1959902473]
 
-[node name="Chao10" type="StaticBody2D" parent="Chaos" unique_id=885995276]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D5" unique_id=1662354588]
+position = Vector2(3115, 47)
+shape = SubResource("RectangleShape2D_wof2h")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao10" unique_id=550643954]
-position = Vector2(2854.25, 259)
-shape = SubResource("RectangleShape2D_l73k2")
-one_way_collision = true
+[node name="StaticBody2D6" type="StaticBody2D" parent="." unique_id=1451622297]
 
-[node name="Chao11" type="StaticBody2D" parent="Chaos" unique_id=1178589079]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D6" unique_id=1722627429]
+position = Vector2(4042, 304)
+shape = SubResource("RectangleShape2D_mij16")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao11" unique_id=860319507]
-position = Vector2(2995, 146)
-shape = SubResource("RectangleShape2D_sikd7")
-one_way_collision = true
+[node name="Portal" parent="." unique_id=916877430 instance=ExtResource("14_ixcj5")]
+position = Vector2(6611, 283)
+proxima_cena = "uid://dge4nkyrfff5b"
 
-[node name="Chao12" type="StaticBody2D" parent="Chaos" unique_id=932741961]
+[node name="Portal2" parent="." unique_id=1190730108 instance=ExtResource("14_ixcj5")]
+position = Vector2(-482, 300)
+rotation = 3.1415927
+proxima_cena = "uid://bnk0fntv5vsi3"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao12" unique_id=1869605077]
-position = Vector2(3116, 38.75)
-shape = SubResource("RectangleShape2D_bvod8")
-one_way_collision = true
+[node name="PocaoVida" parent="." unique_id=1391192841 instance=ExtResource("15_3djnq")]
+position = Vector2(1471, -75)
 
-[node name="Chao13" type="StaticBody2D" parent="Chaos" unique_id=1400014268]
+[node name="PocaoVida2" parent="." unique_id=1236675023 instance=ExtResource("15_3djnq")]
+position = Vector2(4654, -168)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao13" unique_id=893873438]
-position = Vector2(3527, 421)
-shape = SubResource("RectangleShape2D_05s5m")
+[node name="HUD" parent="." unique_id=1922965063 instance=ExtResource("18_1cdq8")]
 
-[node name="Chao14" type="StaticBody2D" parent="Chaos" unique_id=766252299]
+[node name="zona de morte" type="Area2D" parent="HUD" unique_id=226383160]
+script = ExtResource("19_ui71b")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao14" unique_id=684944206]
-position = Vector2(4047, 285)
-shape = SubResource("RectangleShape2D_whyow")
-
-[node name="Chao15" type="StaticBody2D" parent="Chaos" unique_id=506233534]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao15" unique_id=2135906250]
-position = Vector2(4467.875, 31)
-shape = SubResource("RectangleShape2D_mkpk3")
-one_way_collision = true
-
-[node name="Chao16" type="StaticBody2D" parent="Chaos" unique_id=1173778654]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao16" unique_id=1981574448]
-position = Vector2(4683, -59)
-shape = SubResource("RectangleShape2D_atc7o")
-one_way_collision = true
-
-[node name="Chao17" type="StaticBody2D" parent="Chaos" unique_id=890900441]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao17" unique_id=1288266026]
-position = Vector2(5830.75, 472.75)
-shape = SubResource("RectangleShape2D_s3tr5")
-
-[node name="Chao18" type="StaticBody2D" parent="Chaos" unique_id=352553443]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao18" unique_id=1498922765]
-position = Vector2(6753, 280)
-shape = SubResource("RectangleShape2D_tbxup")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HUD/zona de morte" unique_id=1827491803]
+position = Vector2(2711.125, 1128)
+shape = SubResource("RectangleShape2D_8wl5l")

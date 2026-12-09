@@ -2,6 +2,7 @@ extends CharacterBody2D
 
 @onready var sprite: Sprite2D = $Sprite2D
 @onready var anim: AnimationPlayer = $anim
+@onready var som_dano: AudioStreamPlayer = $SomDano
 
 const VELOCIDADE = 200.0
 const GRAVIDADE = 980.0
@@ -26,22 +27,8 @@ func _enter_tree():
 
 
 func _registrar_teclas():
-	# Cria as ações de movimento sem precisar mexer no Mapa de Entrada:
-	# pular = W / seta cima, mover_esquerda = A / seta esquerda, mover_direita = D / seta direita
-	_criar_acao("pular", [KEY_W, KEY_UP])
-	_criar_acao("mover_esquerda", [KEY_A, KEY_LEFT])
-	_criar_acao("mover_direita", [KEY_D, KEY_RIGHT])
-
-
-func _criar_acao(nome: String, teclas: Array):
-	if InputMap.has_action(nome):
-		return
-	InputMap.add_action(nome)
-	for tecla in teclas:
-		var evento := InputEventKey.new()
-		evento.physical_keycode = tecla
-		InputMap.action_add_event(nome, evento)
-
+	# As teclas são carregadas e configuradas pelo singleton Settings.
+	Settings.aplicar_teclas()
 
 func _ready():
 	anim.play("idle")
@@ -68,7 +55,7 @@ func _physics_process(delta):
 		velocity.y = -forca_pulo
 
 	# Disparar com Espaço
-	if Input.is_action_just_pressed("ui_accept"):
+	if Input.is_action_just_pressed("atirar"):
 		atirar()
 
 	move_and_slide()
@@ -99,9 +86,14 @@ func receber_dano(quantidade: int):
 	if esta_morto:
 		return
 
+	# Som de dano da Sky
+	som_dano.stop()
+	som_dano.play()
+
 	# A vida é controlada pela barra
 	get_tree().call_group("barra_vida", "tomar_dano", quantidade)
-	get_tree().call_group("camera", "_add_trauma", 0.5)
+	if Settings.tremor_ativo:
+		get_tree().call_group("camera", "_add_trauma", 0.5)
 
 	modulate = Color(1, 0.3, 0.3)
 	await get_tree().create_timer(0.15).timeout

@@ -67,3 +67,17 @@ func _definir_exibicao(vida: float) -> void:
 	var px := barra_inicio_px + t * (barra_fim_px - barra_inicio_px)
 	value = px / largura * max_value
 	tint_progress = Color.from_hsv(t * 0.33, 0.8, 0.9)
+
+func curar(quantidade: float) -> bool:
+	if _morreu or quantidade <= 0.0 or vida_atual >= vida_maxima:
+		return false
+
+	vida_atual = minf(vida_atual + quantidade, vida_maxima)
+	if _tween:
+		_tween.kill()
+	_tween = create_tween()
+	_tween.tween_method(_definir_exibicao, _vida_exibida, vida_atual, 0.25)
+	# Ao curar, volta ao retrato normal imediatamente.
+	_id_dano += 1
+	texture_over = textura_normal
+	return true

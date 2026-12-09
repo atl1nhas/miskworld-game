@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c3a3strtr3cuj"]
+
+[ext_resource type="Texture2D" uid="uid://c78djovq1agef" path="res://Arte/itens/pocao_vida.png" id="1_pocao"]
+[ext_resource type="Script" uid="uid://qhectaxim0hv" path="res://Arte/itens/pocao.gd" id="2_script"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pocao"]
+radius = 30.0
+
+[node name="PocaoVida" type="Area2D" unique_id=1391192841]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2_script")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=998061]
+texture = ExtResource("1_pocao")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=158184671]
+position = Vector2(3, 8)
+shape = SubResource("CircleShape2D_pocao")
