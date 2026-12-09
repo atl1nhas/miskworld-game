@@ -1,11 +1,15 @@
 [gd_scene format=3 uid="uid://bnv0amdq1ikhy"]
 
+[ext_resource type="Script" uid="uid://q2ggy8s1u13a" path="res://niveis/hud.gd" id="1_v7yxp"]
 [ext_resource type="Texture2D" uid="uid://isar87fo5shm" path="res://Arte/UI/barra de vida/menor_barra_vida_over_retrato2.png" id="1_wp0la"]
 [ext_resource type="Script" uid="uid://ckq7new43he3b" path="res://Arte/UI/barra de vida/barra_de_vida.gd" id="2_6p482"]
 [ext_resource type="Texture2D" uid="uid://bvk44o3c4e5d4" path="res://Arte/UI/barra de vida/menor_barra_vida_fill.png" id="2_v7yxp"]
+[ext_resource type="Texture2D" uid="uid://c78djovq1agef" path="res://Arte/itens/pocao_vida.png" id="2_vct4r"]
 [ext_resource type="Texture2D" uid="uid://cv3eqs78v4dca" path="res://Arte/UI/barra de vida/menor_barra_vida_over_retrato1.png" id="4_vct4r"]
 
 [node name="HUD" type="CanvasLayer" unique_id=1922965063]
+script = ExtResource("1_v7yxp")
+icone_pocao = ExtResource("2_vct4r")
 
 [node name="BarraDeVida" type="TextureProgressBar" parent="." unique_id=1803570409]
 offset_right = 638.0

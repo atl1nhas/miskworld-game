@@ -3,8 +3,13 @@ extends Node
 const SAVE_PATH := "user://configuracoes.cfg"
 var volume_musica: float = 0.8
 var tremor_ativo: bool = true
-var teclas := {"mover_esquerda": KEY_A, "mover_direita": KEY_D, "pular": KEY_W, "atirar": KEY_SPACE}
-
+var teclas := {
+	"mover_esquerda": KEY_A,
+	"mover_direita": KEY_D,
+	"pular": KEY_W,
+	"atirar": KEY_SPACE,
+	"usar_pocao": KEY_H
+}
 func _ready() -> void:
 	carregar()
 	aplicar_teclas()

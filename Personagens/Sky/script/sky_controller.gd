@@ -1,3 +1,4 @@
+
 extends CharacterBody2D
 
 @onready var sprite: Sprite2D = $Sprite2D
@@ -10,25 +11,29 @@ const PROJETIL = preload("res://projetil.tscn")
 
 ## Força do pulo (quanto maior, mais alto ela pula)
 @export var forca_pulo := 800.0
-## Altura em que a magia sai, em pixels a partir do centro da Sky (positivo = mais para baixo).
-## 45 é aproximadamente a altura da mão dela.
+
+## Altura em que a magia sai
 @export var altura_do_tiro := 45.0
 
 var esta_morto = false
 var direcao_olhando = 1
 
+# SISTEMA DE POÇÕES
+signal pocoes_alteradas(quantidade)
+
+var pocoes_vida = 0
+
 
 func _enter_tree():
-	# _enter_tree roda ANTES de qualquer _ready da cena.
-	# Assim o esqueleto (que procura o player no _ready dele)
-	# sempre encontra a Sky, não importa a ordem dos nós na árvore.
+	# Adiciona a Sky ao grupo player
 	add_to_group("player")
 	_registrar_teclas()
 
 
 func _registrar_teclas():
-	# As teclas são carregadas e configuradas pelo singleton Settings.
+	# As teclas são carregadas pelo singleton Settings
 	Settings.aplicar_teclas()
+
 
 func _ready():
 	anim.play("idle")
@@ -41,7 +46,7 @@ func _physics_process(delta):
 	if esta_morto:
 		velocity.x = 0
 		move_and_slide()
-		return # não troca a animação: a "die" continua tocando
+		return
 
 	var direcao = Input.get_axis("mover_esquerda", "mover_direita")
 	velocity.x = direcao * VELOCIDADE
@@ -50,7 +55,7 @@ func _physics_process(delta):
 		direcao_olhando = sign(direcao)
 		sprite.flip_h = direcao < 0
 
-	# Pular com W ou seta para cima (só quando está no chão)
+	# Pular com W ou seta para cima
 	if Input.is_action_just_pressed("pular") and is_on_floor():
 		velocity.y = -forca_pulo
 
@@ -58,21 +63,21 @@ func _physics_process(delta):
 	if Input.is_action_just_pressed("atirar"):
 		atirar()
 
+	# Usar poção com H
+	if Input.is_action_just_pressed("usar_pocao"):
+		usar_pocao()
+
 	move_and_slide()
 	atualizar_animacao()
 
 
 func atualizar_animacao():
-	# Chamado DEPOIS do move_and_slide: se a Sky bater numa parede,
-	# velocity.x vira 0 e ela volta pro idle em vez de "andar parada".
 	if not is_on_floor():
 		anim.play("jump" if velocity.y < 0 else "fall")
 	elif abs(velocity.x) > 1.0:
 		anim.play("move")
 	else:
 		anim.play("idle")
-	# Obs.: play() com a mesma animação que já está tocando NÃO reinicia ela,
-	# então dá pra chamar todo frame sem problema.
 
 
 func atirar():
@@ -92,6 +97,7 @@ func receber_dano(quantidade: int):
 
 	# A vida é controlada pela barra
 	get_tree().call_group("barra_vida", "tomar_dano", quantidade)
+
 	if Settings.tremor_ativo:
 		get_tree().call_group("camera", "_add_trauma", 0.5)
 
@@ -103,10 +109,43 @@ func receber_dano(quantidade: int):
 func morrer():
 	if esta_morto:
 		return
+
 	esta_morto = true
 	print("Player morreu!")
 
 	anim.play("die")
-	# Espera a animação de morte terminar inteira antes de recarregar
+
+	# Espera a animação de morte terminar
 	await anim.animation_finished
 	get_tree().reload_current_scene()
+
+
+# ==================================
+# SISTEMA DE POÇÕES DE VIDA
+# ==================================
+
+func coletar_pocao():
+	pocoes_vida += 1
+	pocoes_alteradas.emit(pocoes_vida)
+
+	print("Poções coletadas: ", pocoes_vida)
+
+
+func usar_pocao():
+	if pocoes_vida <= 0:
+		return
+
+	var barra = get_tree().get_first_node_in_group("barra_vida")
+
+	if barra == null:
+		push_warning("Barra de vida não encontrada!")
+		return
+
+	# Recupera 30 pontos de vida
+	if barra.curar(30.0):
+		pocoes_vida -= 1
+		pocoes_alteradas.emit(pocoes_vida)
+
+		print("Poções restantes: ", pocoes_vida)
+	else:
+		print("Não foi possível usar a poção!")
