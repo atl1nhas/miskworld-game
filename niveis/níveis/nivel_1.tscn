@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://bnk0fntv5vsi3"]
 
+[ext_resource type="AudioStream" path="res://Audio/musica_fase.mp3" id="21_musica"]
+[ext_resource type="Script" path="res://niveis/musica_fase.gd" id="22_music_script"]
+
 [ext_resource type="Texture2D" uid="uid://da5p6lyyrfgvi" path="res://niveis/níveis/assets/Nivel 1/Backgrounds/fundo1.jpg" id="1_m2gv8"]
 [ext_resource type="Texture2D" uid="uid://bcohcung3230h" path="res://niveis/níveis/assets/Nivel 1/Backgrounds/fundo2.jpg" id="2_320mp"]
 [ext_resource type="Texture2D" uid="uid://bl6xe3tuvwtah" path="res://niveis/níveis/assets/Nivel 1/Backgrounds/fundo3.jpg" id="3_kd3qp"]
@@ -16,9 +19,9 @@
 [ext_resource type="PackedScene" uid="uid://bnv0amdq1ikhy" path="res://niveis/hud.tscn" id="14_v2vxo"]
 [ext_resource type="Script" uid="uid://dbck73ne6koop" path="res://niveis/camera_2d.gd" id="15_kjctg"]
 [ext_resource type="PackedScene" uid="uid://b8pgrqcub2f00" path="res://timer.tscn" id="16_ff7n3"]
-[ext_resource type="PackedScene" uid="uid://bp6wdplneiynb" path="res://Personagens/Npcs/slime.tscn" id="17_falo8"]
 [ext_resource type="PackedScene" uid="uid://djq74tywrn3l1" path="res://Personagens/Sky/scene/sky.tscn" id="18_cmtk2"]
 [ext_resource type="PackedScene" uid="uid://ctnsvoyj2po2p" path="res://Personagens/Npcs/Esqueleto/esqueleto.tscn" id="19_mxnq2"]
+[ext_resource type="PackedScene" uid="uid://c3a3strtr3cuj" path="res://Arte/itens/pocao.tscn" id="20_ff7n3"]
 [ext_resource type="PackedScene" uid="uid://5in4yjdx3a7k" path="res://Arte/portal/portal.tscn" id="20_kjctg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7a3jq"]
@@ -138,6 +141,11 @@ scale_max = 0.79999995
 color = Color(0.65882355, 0.4745098, 1, 1)
 
 [node name="Nivel 1" type="Node2D" unique_id=773381630]
+script = ExtResource("22_music_script")
+
+[node name="MusicaFase" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("21_musica")
+volume_db = -8.0
 
 [node name="Node2D2" type="Node2D" parent="." unique_id=262024919]
 position = Vector2(2687, 0)
@@ -782,10 +790,6 @@ position = Vector2(-576, -324)
 
 [node name="Node2D" type="Node2D" parent="." unique_id=811598348]
 
-[node name="EmberSlime" parent="Node2D" unique_id=126382294 instance=ExtResource("17_falo8")]
-position = Vector2(793, 423.00003)
-scale = Vector2(5, 5)
-
 [node name="Sky" parent="Node2D" unique_id=111026711 instance=ExtResource("18_cmtk2")]
 position = Vector2(116, 422)
 
@@ -793,6 +797,39 @@ position = Vector2(116, 422)
 position = Vector2(1072, 436)
 scale = Vector2(1, 1)
 
+[node name="Esqueleto2" parent="Node2D" unique_id=1014365198 instance=ExtResource("19_mxnq2")]
+position = Vector2(1441, -293)
+scale = Vector2(1, 1)
+
+[node name="Esqueleto3" parent="Node2D" unique_id=1087341944 instance=ExtResource("19_mxnq2")]
+position = Vector2(2720, 60)
+scale = Vector2(1, 1)
+
+[node name="Esqueleto4" parent="Node2D" unique_id=350166194 instance=ExtResource("19_mxnq2")]
+position = Vector2(4737, 155)
+scale = Vector2(1, 1)
+
+[node name="Esqueleto5" parent="Node2D" unique_id=1949132803 instance=ExtResource("19_mxnq2")]
+position = Vector2(7927, 362)
+scale = Vector2(1, 1)
+
+[node name="Esqueleto6" parent="Node2D" unique_id=1491287123 instance=ExtResource("19_mxnq2")]
+position = Vector2(8104, 346)
+scale = Vector2(1, 1)
+
+[node name="Esqueleto7" parent="Node2D" unique_id=1944693172 instance=ExtResource("19_mxnq2")]
+position = Vector2(7762, 355)
+scale = Vector2(1, 1)
+
 [node name="Portal" parent="." unique_id=1020174128 instance=ExtResource("20_kjctg")]
 position = Vector2(8887, 138)
 proxima_cena = "uid://be6dm7uxnkt5u"
+
+[node name="PocaoVida" parent="." unique_id=1391192841 instance=ExtResource("20_ff7n3")]
+position = Vector2(1245, -226)
+
+[node name="PocaoVida2" parent="." unique_id=1362702414 instance=ExtResource("20_ff7n3")]
+position = Vector2(3514, -101)
+
+[node name="PocaoVida3" parent="." unique_id=1169645308 instance=ExtResource("20_ff7n3")]
+position = Vector2(6842, -135)

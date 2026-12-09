@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ctxstxv7is20r" path="res://Personagens/Sky/script/sky_controller.gd" id="1_aoj8h"]
 [ext_resource type="Texture2D" uid="uid://offevtewcby1" path="res://Personagens/Sky/sky_spritesheet_grid.png" id="2_1kpd1"]
+[ext_resource type="AudioStream" path="res://Audio/dano_sky.mp3" id="3_dano"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_auodq"]
 size = Vector2(70, 245)
@@ -144,3 +145,7 @@ shape = SubResource("RectangleShape2D_auodq")
 
 [node name="anim" type="AnimationPlayer" parent="." unique_id=1712930837]
 libraries/ = SubResource("AnimationLibrary_41pu6")
+
+[node name="SomDano" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_dano")
+volume_db = -2.0

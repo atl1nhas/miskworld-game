@@ -1,0 +1,20 @@
+POÇÃO DE VIDA COLETÁVEL - MISKWORLD (Godot 4)
+
+O que vem neste pacote:
+- Arte/itens/pocao_vida.png: sprite da poção.
+- Arte/itens/pocao.tscn e pocao.gd: item coletável.
+- Arte/UI/barra de vida/barra_de_vida.gd: barra com função curar().
+- niveis/hud.tscn: caminhos de recursos ajustados para as pastas que existem no projeto enviado.
+
+INSTALAÇÃO
+1. Extraia o conteúdo do ZIP na pasta principal do projeto e aceite mesclar/substituir.
+2. No Godot, abra a cena de uma fase (nivel_1.tscn, nivel_2.tscn ou nivel_3.tscn).
+3. Arraste res://Arte/itens/pocao.tscn da aba FileSystem para a fase.
+4. Posicione a poção sobre uma plataforma. Duplique para colocar mais.
+
+COMPORTAMENTO
+- Ao tocar na poção, a Sky recupera 30 pontos de vida.
+- A poção desaparece somente se recuperar vida. Se a barra já estiver cheia, ela permanece no cenário.
+- A cura respeita o limite de 100 pontos de vida.
+
+OBS.: A cena foi preparada para o player do projeto (grupo 'player', camada de colisão 2) e para a barra no grupo 'barra_vida'.

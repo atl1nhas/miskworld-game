@@ -19,6 +19,8 @@
 [ext_resource type="Script" uid="uid://dbck73ne6koop" path="res://niveis/camera_2d.gd" id="17_0w8pk"]
 [ext_resource type="PackedScene" uid="uid://b8pgrqcub2f00" path="res://timer.tscn" id="18_ve3do"]
 [ext_resource type="Script" uid="uid://dfa24e8dsexu7" path="res://niveis/níveis/assets/Nivel3/zona_de_morte.gd" id="19_ve3do"]
+[ext_resource type="AudioStream" uid="uid://c6ow2moi27wmx" path="res://Audio/musica_fase.mp3" id="24_musica"]
+[ext_resource type="Script" uid="uid://fsv85nx5df8q" path="res://niveis/musica_fase.gd" id="25_music_script"]
 
 [sub_resource type="Gradient" id="Gradient_5ipfx"]
 offsets = PackedFloat32Array(0, 0.981203)
@@ -91,6 +93,11 @@ size = Vector2(3284, 136)
 size = Vector2(8351.5, 999)
 
 [node name="Nivel3" type="Node2D" unique_id=2041723721]
+script = ExtResource("25_music_script")
+
+[node name="MusicaFase" type="AudioStreamPlayer" parent="." unique_id=1227626775]
+stream = ExtResource("24_musica")
+volume_db = -8.0
 
 [node name="Background" type="Node2D" parent="." unique_id=1105520958]
 modulate = Color(1, 0.85490197, 1, 1)

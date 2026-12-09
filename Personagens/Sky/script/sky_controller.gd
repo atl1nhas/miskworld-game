@@ -2,6 +2,7 @@ extends CharacterBody2D
 
 @onready var sprite: Sprite2D = $Sprite2D
 @onready var anim: AnimationPlayer = $anim
+@onready var som_dano: AudioStreamPlayer = $SomDano
 
 const VELOCIDADE = 200.0
 const GRAVIDADE = 980.0
@@ -84,6 +85,10 @@ func atirar():
 func receber_dano(quantidade: int):
 	if esta_morto:
 		return
+
+	# Som de dano da Sky
+	som_dano.stop()
+	som_dano.play()
 
 	# A vida é controlada pela barra
 	get_tree().call_group("barra_vida", "tomar_dano", quantidade)
