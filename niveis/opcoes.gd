@@ -96,7 +96,7 @@ func _aguardar_tecla(acao: String) -> void:
 func _input(event: InputEvent) -> void:
 	if aguardando_tecla == "" or not event is InputEventKey or not event.pressed or event.echo:
 		return
-	var tecla := event.physical_keycode
+	var tecla: int = event.physical_keycode
 	if tecla == KEY_ESCAPE:
 		aguardando_tecla = ""
 		return
