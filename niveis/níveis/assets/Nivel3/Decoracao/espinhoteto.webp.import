@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cxhh74o5o0lee"
-path="res://.godot/imported/espinhoteto.webp-2a1b8b3286fa42bd0370c6cc379514ab.ctex"
+path="res://.godot/imported/espinhoteto.webp-0a4a4d5d1629ad755b4c4c18c4e330ed.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Nivel3/Decoracao/espinhoteto.webp"
-dest_files=["res://.godot/imported/espinhoteto.webp-2a1b8b3286fa42bd0370c6cc379514ab.ctex"]
+source_file="res://niveis/níveis/assets/Nivel3/Decoracao/espinhoteto.webp"
+dest_files=["res://.godot/imported/espinhoteto.webp-0a4a4d5d1629ad755b4c4c18c4e330ed.ctex"]
 
 [params]
 

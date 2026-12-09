@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://du5bi4m0syaby"
-path="res://.godot/imported/p5.webp-a9e6114d416fcb45bdcf2eda99d3b29d.ctex"
+path="res://.godot/imported/p5.webp-075b563f4d70deef3278484551a50aef.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Nivel3/Plataformas/p5.webp"
-dest_files=["res://.godot/imported/p5.webp-a9e6114d416fcb45bdcf2eda99d3b29d.ctex"]
+source_file="res://niveis/níveis/assets/Nivel3/Plataformas/p5.webp"
+dest_files=["res://.godot/imported/p5.webp-075b563f4d70deef3278484551a50aef.ctex"]
 
 [params]
 

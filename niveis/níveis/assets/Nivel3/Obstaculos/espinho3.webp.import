@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://byfl0mnv27xtn"
-path="res://.godot/imported/espinho3.webp-3f98562999ee957dd0e17afbc3f5a0cd.ctex"
+path="res://.godot/imported/espinho3.webp-7e1efca2be213082d9e5c839672f45f8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Nivel3/Obstaculos/espinho3.webp"
-dest_files=["res://.godot/imported/espinho3.webp-3f98562999ee957dd0e17afbc3f5a0cd.ctex"]
+source_file="res://niveis/níveis/assets/Nivel3/Obstaculos/espinho3.webp"
+dest_files=["res://.godot/imported/espinho3.webp-7e1efca2be213082d9e5c839672f45f8.ctex"]
 
 [params]
 

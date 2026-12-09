@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cxl7cfccennnq"
-path="res://.godot/imported/pedrinhas.webp-0a7415f12f3ed9498239b479c9204d4b.ctex"
+path="res://.godot/imported/pedrinhas.webp-05b630c1fc65b23a21c3ff68d3255f1b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Nivel3/Decoracao/pedrinhas.webp"
-dest_files=["res://.godot/imported/pedrinhas.webp-0a7415f12f3ed9498239b479c9204d4b.ctex"]
+source_file="res://niveis/níveis/assets/Nivel3/Decoracao/pedrinhas.webp"
+dest_files=["res://.godot/imported/pedrinhas.webp-05b630c1fc65b23a21c3ff68d3255f1b.ctex"]
 
 [params]
 
