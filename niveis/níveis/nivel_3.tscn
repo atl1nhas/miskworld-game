@@ -18,6 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://ctnsvoyj2po2p" path="res://Personagens/Npcs/Esqueleto/esqueleto.tscn" id="16_0w8pk"]
 [ext_resource type="Script" uid="uid://dbck73ne6koop" path="res://niveis/camera_2d.gd" id="17_0w8pk"]
 [ext_resource type="PackedScene" uid="uid://b8pgrqcub2f00" path="res://timer.tscn" id="18_ve3do"]
+[ext_resource type="Script" uid="uid://dfa24e8dsexu7" path="res://niveis/níveis/assets/Nivel3/zona_de_morte.gd" id="19_ve3do"]
 
 [sub_resource type="Gradient" id="Gradient_5ipfx"]
 offsets = PackedFloat32Array(0, 0.981203)
@@ -85,6 +86,9 @@ size = Vector2(2302.5, 602)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wof2h"]
 size = Vector2(3284, 136)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mij16"]
+size = Vector2(8351.5, 999)
 
 [node name="Nivel3" type="Node2D" unique_id=2041723721]
 
@@ -286,6 +290,7 @@ texture = SubResource("GradientTexture2D_064cr")
 [node name="Portal" parent="." unique_id=916877430 instance=ExtResource("13_l1bu4")]
 position = Vector2(-796, 45)
 rotation = 3.1415927
+proxima_cena = "uid://be6dm7uxnkt5u"
 
 [node name="Node2D" type="Node2D" parent="." unique_id=1127575991]
 
@@ -348,3 +353,10 @@ usar_limite_y = false
 
 [node name="timer" parent="Camera2D" unique_id=584174954 instance=ExtResource("18_ve3do")]
 position = Vector2(-576, -324)
+
+[node name="zona de morte" type="Area2D" parent="." unique_id=33231910]
+script = ExtResource("19_ve3do")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="zona de morte" unique_id=1084114592]
+position = Vector2(2771.25, 1768)
+shape = SubResource("RectangleShape2D_mij16")

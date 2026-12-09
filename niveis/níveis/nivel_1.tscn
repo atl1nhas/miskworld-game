@@ -762,6 +762,11 @@ lifetime = 5.0
 randomness = 1.0
 process_material = SubResource("ParticleProcessMaterial_aa6ia")
 
+[node name="Portal2" parent="." unique_id=916877430 instance=ExtResource("20_kjctg")]
+position = Vector2(-149, 445)
+rotation = 3.1415927
+proxima_cena = "uid://b50p10rjkeo11"
+
 [node name="Obstaculos" type="Node2D" parent="." unique_id=2008698821]
 
 [node name="HUD" parent="." unique_id=1922965063 instance=ExtResource("14_v2vxo")]
@@ -782,12 +787,12 @@ position = Vector2(793, 423.00003)
 scale = Vector2(5, 5)
 
 [node name="Sky" parent="Node2D" unique_id=111026711 instance=ExtResource("18_cmtk2")]
-position = Vector2(8789, 64)
+position = Vector2(116, 422)
 
 [node name="Esqueleto" parent="Node2D" unique_id=1616113235 instance=ExtResource("19_mxnq2")]
 position = Vector2(1072, 436)
 scale = Vector2(1, 1)
 
-[node name="Portal" parent="." unique_id=916877430 instance=ExtResource("20_kjctg")]
+[node name="Portal" parent="." unique_id=1020174128 instance=ExtResource("20_kjctg")]
 position = Vector2(8887, 138)
 proxima_cena = "uid://be6dm7uxnkt5u"

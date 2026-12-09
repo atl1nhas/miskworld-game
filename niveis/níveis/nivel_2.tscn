@@ -629,3 +629,4 @@ proxima_cena = "uid://dge4nkyrfff5b"
 [node name="Portal2" parent="." unique_id=1190730108 instance=ExtResource("14_ixcj5")]
 position = Vector2(-482, 300)
 rotation = 3.1415927
+proxima_cena = "uid://bnk0fntv5vsi3"
