@@ -19,6 +19,7 @@
 [ext_resource type="Script" uid="uid://dbck73ne6koop" path="res://niveis/camera_2d.gd" id="17_0w8pk"]
 [ext_resource type="PackedScene" uid="uid://b8pgrqcub2f00" path="res://timer.tscn" id="18_ve3do"]
 [ext_resource type="Script" uid="uid://dfa24e8dsexu7" path="res://niveis/níveis/assets/Nivel3/zona_de_morte.gd" id="19_ve3do"]
+[ext_resource type="PackedScene" uid="uid://bnv0amdq1ikhy" path="res://niveis/hud.tscn" id="22_3ovno"]
 [ext_resource type="AudioStream" uid="uid://c6ow2moi27wmx" path="res://Audio/musica_fase.mp3" id="24_musica"]
 [ext_resource type="Script" uid="uid://fsv85nx5df8q" path="res://niveis/musica_fase.gd" id="25_music_script"]
 
@@ -95,7 +96,7 @@ size = Vector2(8351.5, 999)
 [node name="Nivel3" type="Node2D" unique_id=2041723721]
 script = ExtResource("25_music_script")
 
-[node name="MusicaFase" type="AudioStreamPlayer" parent="." unique_id=1227626775]
+[node name="MusicaFase" type="AudioStreamPlayer" parent="." unique_id=811852477]
 stream = ExtResource("24_musica")
 volume_db = -8.0
 
@@ -367,3 +368,5 @@ script = ExtResource("19_ve3do")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="zona de morte" unique_id=1084114592]
 position = Vector2(2771.25, 1768)
 shape = SubResource("RectangleShape2D_mij16")
+
+[node name="HUD" parent="." unique_id=1922965063 instance=ExtResource("22_3ovno")]

@@ -1,8 +1,5 @@
 [gd_scene format=3 uid="uid://be6dm7uxnkt5u"]
 
-[ext_resource type="AudioStream" path="res://Audio/musica_fase.mp3" id="23_musica"]
-[ext_resource type="Script" path="res://niveis/musica_fase.gd" id="25_music_script"]
-
 [ext_resource type="Texture2D" uid="uid://bdpipmb46orx6" path="res://niveis/níveis/assets/Nivel2/Background/fundo.jpg" id="1_3ux85"]
 [ext_resource type="Texture2D" uid="uid://cd10ska1x544t" path="res://niveis/níveis/assets/Nivel2/Background/fundo2.jpg" id="2_ug47r"]
 [ext_resource type="Texture2D" uid="uid://cq5f4y8iosf06" path="res://niveis/níveis/assets/Nivel2/Background/fundo3.jpg" id="3_pnk7n"]
@@ -18,6 +15,9 @@
 [ext_resource type="PackedScene" uid="uid://b8pgrqcub2f00" path="res://timer.tscn" id="13_ixcj5"]
 [ext_resource type="PackedScene" uid="uid://5in4yjdx3a7k" path="res://Arte/portal/portal.tscn" id="14_ixcj5"]
 [ext_resource type="PackedScene" uid="uid://c3a3strtr3cuj" path="res://Arte/itens/pocao.tscn" id="15_3djnq"]
+[ext_resource type="PackedScene" uid="uid://bnv0amdq1ikhy" path="res://niveis/hud.tscn" id="18_1cdq8"]
+[ext_resource type="AudioStream" uid="uid://c6ow2moi27wmx" path="res://Audio/musica_fase.mp3" id="23_musica"]
+[ext_resource type="Script" uid="uid://fsv85nx5df8q" path="res://niveis/musica_fase.gd" id="25_music_script"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nv4oy"]
 size = Vector2(211.00006, 8.200001)
@@ -96,7 +96,7 @@ size = Vector2(496, 148)
 [node name="Nivel2" type="Node2D" unique_id=68385128]
 script = ExtResource("25_music_script")
 
-[node name="MusicaFase" type="AudioStreamPlayer" parent="."]
+[node name="MusicaFase" type="AudioStreamPlayer" parent="." unique_id=2069882446]
 stream = ExtResource("23_musica")
 volume_db = -8.0
 
@@ -661,3 +661,5 @@ position = Vector2(1471, -75)
 
 [node name="PocaoVida2" parent="." unique_id=1236675023 instance=ExtResource("15_3djnq")]
 position = Vector2(4654, -168)
+
+[node name="HUD" parent="." unique_id=1922965063 instance=ExtResource("18_1cdq8")]
