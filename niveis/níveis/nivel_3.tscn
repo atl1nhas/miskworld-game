@@ -1,17 +1,23 @@
 [gd_scene format=3 uid="uid://dge4nkyrfff5b"]
 
-[ext_resource type="Texture2D" uid="uid://bylxrrpbvyqxg" path="res://assets/Nivel3/Backgrounds/fundo1.png" id="1_ai75a"]
-[ext_resource type="Texture2D" uid="uid://c8tokdf5uebcq" path="res://assets/Nivel3/Backgrounds/fundo2.png" id="2_1col5"]
-[ext_resource type="Texture2D" uid="uid://4e4squyjum1l" path="res://assets/Nivel3/Backgrounds/fundo3.png" id="3_sfkl1"]
-[ext_resource type="Texture2D" uid="uid://d13qqyf4aqdot" path="res://assets/Nivel3/Backgrounds/fundo4.png" id="4_cdqb5"]
-[ext_resource type="Texture2D" uid="uid://bnhpfqv0ilw08" path="res://assets/Nivel3/Backgrounds/fundo5.webp" id="5_turtx"]
-[ext_resource type="Texture2D" uid="uid://dwocppxbpt8xi" path="res://assets/Nivel3/Backgrounds/fundo6.jpeg" id="6_alg0b"]
-[ext_resource type="Texture2D" uid="uid://du5bi4m0syaby" path="res://assets/Nivel3/Plataformas/p5.webp" id="7_cdqb5"]
-[ext_resource type="Texture2D" uid="uid://db1q8jhq8dii4" path="res://assets/Nivel3/Plataformas/p4.webp" id="8_turtx"]
-[ext_resource type="Texture2D" uid="uid://4i04md6bsbe6" path="res://assets/Nivel3/Decoracao/luminaria.webp" id="9_alg0b"]
-[ext_resource type="Texture2D" uid="uid://cjc05e0wsnyme" path="res://assets/Nivel3/Decoracao/placa.webp" id="10_30wi5"]
-[ext_resource type="Texture2D" uid="uid://cxhh74o5o0lee" path="res://assets/Nivel3/Decoracao/espinhoteto.webp" id="11_63hhv"]
-[ext_resource type="Texture2D" uid="uid://bjwjf1dalw0o8" path="res://assets/Nivel3/Obstaculos/espinho1.webp" id="12_w66hf"]
+[ext_resource type="Texture2D" uid="uid://bylxrrpbvyqxg" path="res://niveis/níveis/assets/Nivel3/Backgrounds/fundo1.png" id="1_ai75a"]
+[ext_resource type="Texture2D" uid="uid://c8tokdf5uebcq" path="res://niveis/níveis/assets/Nivel3/Backgrounds/fundo2.png" id="2_1col5"]
+[ext_resource type="Texture2D" uid="uid://4e4squyjum1l" path="res://niveis/níveis/assets/Nivel3/Backgrounds/fundo3.png" id="3_sfkl1"]
+[ext_resource type="Texture2D" uid="uid://d13qqyf4aqdot" path="res://niveis/níveis/assets/Nivel3/Backgrounds/fundo4.png" id="4_cdqb5"]
+[ext_resource type="Texture2D" uid="uid://bnhpfqv0ilw08" path="res://niveis/níveis/assets/Nivel3/Backgrounds/fundo5.webp" id="5_turtx"]
+[ext_resource type="Texture2D" uid="uid://dwocppxbpt8xi" path="res://niveis/níveis/assets/Nivel3/Backgrounds/fundo6.jpeg" id="6_alg0b"]
+[ext_resource type="Texture2D" uid="uid://du5bi4m0syaby" path="res://niveis/níveis/assets/Nivel3/Plataformas/p5.webp" id="7_cdqb5"]
+[ext_resource type="Texture2D" uid="uid://db1q8jhq8dii4" path="res://niveis/níveis/assets/Nivel3/Plataformas/p4.webp" id="8_turtx"]
+[ext_resource type="Texture2D" uid="uid://4i04md6bsbe6" path="res://niveis/níveis/assets/Nivel3/Decoracao/luminaria.webp" id="9_alg0b"]
+[ext_resource type="Texture2D" uid="uid://cjc05e0wsnyme" path="res://niveis/níveis/assets/Nivel3/Decoracao/placa.webp" id="10_30wi5"]
+[ext_resource type="Texture2D" uid="uid://cxhh74o5o0lee" path="res://niveis/níveis/assets/Nivel3/Decoracao/espinhoteto.webp" id="11_63hhv"]
+[ext_resource type="Texture2D" uid="uid://bjwjf1dalw0o8" path="res://niveis/níveis/assets/Nivel3/Obstaculos/espinho1.webp" id="12_w66hf"]
+[ext_resource type="PackedScene" uid="uid://5in4yjdx3a7k" path="res://Arte/portal/portal.tscn" id="13_l1bu4"]
+[ext_resource type="PackedScene" uid="uid://bp6wdplneiynb" path="res://Personagens/Npcs/slime.tscn" id="14_qy0bo"]
+[ext_resource type="PackedScene" uid="uid://djq74tywrn3l1" path="res://Personagens/Sky/scene/sky.tscn" id="15_7sv20"]
+[ext_resource type="PackedScene" uid="uid://ctnsvoyj2po2p" path="res://Personagens/Npcs/Esqueleto/esqueleto.tscn" id="16_0w8pk"]
+[ext_resource type="Script" uid="uid://dbck73ne6koop" path="res://niveis/camera_2d.gd" id="17_0w8pk"]
+[ext_resource type="PackedScene" uid="uid://b8pgrqcub2f00" path="res://timer.tscn" id="18_ve3do"]
 
 [sub_resource type="Gradient" id="Gradient_5ipfx"]
 offsets = PackedFloat32Array(0, 0.981203)
@@ -64,6 +70,21 @@ colors = PackedColorArray(0.9660986, 0.43877843, 0.22554463, 1, 1, 1, 1, 0)
 gradient = SubResource("Gradient_lswos")
 fill = 1
 fill_from = Vector2(0.46412557, 0.52242154)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_auodq"]
+size = Vector2(1693.5, 384)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7fmvd"]
+size = Vector2(4743.5, 553)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fx24a"]
+size = Vector2(786, 583.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jg0u2"]
+size = Vector2(2302.5, 602)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wof2h"]
+size = Vector2(3284, 136)
 
 [node name="Nivel3" type="Node2D" unique_id=2041723721]
 
@@ -286,3 +307,69 @@ texture = SubResource("GradientTexture2D_wheth")
 position = Vector2(3402, 873.49994)
 scale = Vector2(51.968754, 13.046873)
 texture = SubResource("GradientTexture2D_064cr")
+
+[node name="Portal" parent="." unique_id=916877430 instance=ExtResource("13_l1bu4")]
+position = Vector2(-796, 45)
+rotation = 3.1415927
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1127575991]
+
+[node name="EmberSlime" parent="Node2D" unique_id=126382294 instance=ExtResource("14_qy0bo")]
+position = Vector2(793, 423.00003)
+scale = Vector2(5, 5)
+
+[node name="Sky" parent="Node2D" unique_id=111026711 instance=ExtResource("15_7sv20")]
+position = Vector2(-676, 28)
+
+[node name="Esqueleto" parent="Node2D" unique_id=1616113235 instance=ExtResource("16_0w8pk")]
+position = Vector2(4261, 514.0002)
+scale = Vector2(5, 5)
+alcance_visao = 999.0
+vida = 500
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1641784924]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=34597601]
+position = Vector2(-13.75, 1362)
+shape = SubResource("RectangleShape2D_auodq")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1828333280]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=837662369]
+position = Vector2(3206.25, 1471)
+shape = SubResource("RectangleShape2D_7fmvd")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=926139978]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1870631567]
+position = Vector2(-442, 461.25)
+shape = SubResource("RectangleShape2D_fx24a")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=663475326]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=2084015664]
+position = Vector2(1279.75, 467)
+shape = SubResource("RectangleShape2D_jg0u2")
+
+[node name="StaticBody2D5" type="StaticBody2D" parent="." unique_id=1781187013]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D5" unique_id=1096055727]
+position = Vector2(810, -237)
+shape = SubResource("RectangleShape2D_wof2h")
+
+[node name="StaticBody2D6" type="StaticBody2D" parent="." unique_id=1914018895]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D6" unique_id=494375461]
+position = Vector2(3535, 41)
+shape = SubResource("RectangleShape2D_jg0u2")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=487041494 node_paths=PackedStringArray("target")]
+position = Vector2(576, 324)
+zoom = Vector2(0.8, 0.8)
+limit_enabled = false
+script = ExtResource("17_0w8pk")
+target = NodePath("../Node2D/Sky")
+usar_limite_y = false
+
+[node name="timer" parent="Camera2D" unique_id=584174954 instance=ExtResource("18_ve3do")]
+position = Vector2(-576, -324)

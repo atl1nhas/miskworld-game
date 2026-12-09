@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://4i04md6bsbe6"
-path="res://.godot/imported/luminaria.webp-9a07d1e60ce8d9276e4685a141aa064b.ctex"
+path="res://.godot/imported/luminaria.webp-d516d805aab3ff66ade5a9f1ca6de99c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Nivel3/Decoracao/luminaria.webp"
-dest_files=["res://.godot/imported/luminaria.webp-9a07d1e60ce8d9276e4685a141aa064b.ctex"]
+source_file="res://niveis/níveis/assets/Nivel3/Decoracao/luminaria.webp"
+dest_files=["res://.godot/imported/luminaria.webp-d516d805aab3ff66ade5a9f1ca6de99c.ctex"]
 
 [params]
 
