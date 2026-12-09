@@ -300,39 +300,39 @@ shape = SubResource("RectangleShape2D_x6e5h")
 position = Vector2(1278.5, 203)
 shape = SubResource("RectangleShape2D_aa6ia")
 
-[node name="StaticBody2D" type="StaticBody2D" parent="Chaoss" unique_id=552031643]
+[node name="Chao3" type="StaticBody2D" parent="Chaoss" unique_id=552031643]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/StaticBody2D" unique_id=913052405]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao3" unique_id=913052405]
 position = Vector2(37, 1202)
 shape = SubResource("RectangleShape2D_pq7v2")
 
-[node name="StaticBody2D2" type="StaticBody2D" parent="Chaoss" unique_id=740082777]
+[node name="Chao4" type="StaticBody2D" parent="Chaoss" unique_id=740082777]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/StaticBody2D2" unique_id=507040232]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao4" unique_id=507040232]
 position = Vector2(918, 1150)
 shape = SubResource("RectangleShape2D_jldop")
 one_way_collision = true
 
-[node name="StaticBody2D3" type="StaticBody2D" parent="Chaoss" unique_id=2107975808]
+[node name="Chao5" type="StaticBody2D" parent="Chaoss" unique_id=2107975808]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/StaticBody2D3" unique_id=796781801]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao5" unique_id=796781801]
 position = Vector2(2778.25, 1229)
 shape = SubResource("RectangleShape2D_tyvxn")
 
-[node name="StaticBody2D4" type="StaticBody2D" parent="Chaoss" unique_id=1307236056]
+[node name="Chao6" type="StaticBody2D" parent="Chaoss" unique_id=1307236056]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/StaticBody2D4" unique_id=1447037110]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao6" unique_id=1447037110]
 position = Vector2(5150, 1210.375)
 shape = SubResource("RectangleShape2D_wheth")
 
-[node name="StaticBody2D5" type="StaticBody2D" parent="Chaoss" unique_id=379683513]
+[node name="Chao7" type="StaticBody2D" parent="Chaoss" unique_id=379683513]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/StaticBody2D5" unique_id=267569796]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao7" unique_id=267569796]
 position = Vector2(2440, -15.5)
 shape = SubResource("RectangleShape2D_064cr")
 
-[node name="StaticBody2D6" type="StaticBody2D" parent="Chaoss" unique_id=386141352]
+[node name="Chao8" type="StaticBody2D" parent="Chaoss" unique_id=386141352]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/StaticBody2D6" unique_id=782329525]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao8" unique_id=782329525]
 position = Vector2(-776, 973)
 shape = SubResource("RectangleShape2D_3p2yv")
