@@ -16,6 +16,7 @@
 [ext_resource type="PackedScene" uid="uid://5in4yjdx3a7k" path="res://Arte/portal/portal.tscn" id="14_ixcj5"]
 [ext_resource type="PackedScene" uid="uid://c3a3strtr3cuj" path="res://Arte/itens/pocao.tscn" id="15_3djnq"]
 [ext_resource type="PackedScene" uid="uid://bnv0amdq1ikhy" path="res://niveis/hud.tscn" id="18_1cdq8"]
+[ext_resource type="Script" uid="uid://dfa24e8dsexu7" path="res://niveis/níveis/assets/Nivel3/zona_de_morte.gd" id="19_ui71b"]
 [ext_resource type="AudioStream" uid="uid://c6ow2moi27wmx" path="res://Audio/musica_fase.mp3" id="23_musica"]
 [ext_resource type="Script" uid="uid://fsv85nx5df8q" path="res://niveis/musica_fase.gd" id="25_music_script"]
 
@@ -92,6 +93,9 @@ size = Vector2(144.5, 123.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mij16"]
 size = Vector2(496, 148)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8wl5l"]
+size = Vector2(8959.75, 999)
 
 [node name="Nivel2" type="Node2D" unique_id=68385128]
 script = ExtResource("25_music_script")
@@ -663,3 +667,10 @@ position = Vector2(1471, -75)
 position = Vector2(4654, -168)
 
 [node name="HUD" parent="." unique_id=1922965063 instance=ExtResource("18_1cdq8")]
+
+[node name="zona de morte" type="Area2D" parent="HUD" unique_id=226383160]
+script = ExtResource("19_ui71b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HUD/zona de morte" unique_id=1827491803]
+position = Vector2(2711.125, 1128)
+shape = SubResource("RectangleShape2D_8wl5l")

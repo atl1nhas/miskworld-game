@@ -1,14 +1,12 @@
 [gd_scene format=3 uid="uid://bnk0fntv5vsi3"]
 
-[ext_resource type="AudioStream" path="res://Audio/musica_fase.mp3" id="21_musica"]
-[ext_resource type="Script" path="res://niveis/musica_fase.gd" id="22_music_script"]
-
 [ext_resource type="Texture2D" uid="uid://da5p6lyyrfgvi" path="res://niveis/níveis/assets/Nivel 1/Backgrounds/fundo1.jpg" id="1_m2gv8"]
 [ext_resource type="Texture2D" uid="uid://bcohcung3230h" path="res://niveis/níveis/assets/Nivel 1/Backgrounds/fundo2.jpg" id="2_320mp"]
 [ext_resource type="Texture2D" uid="uid://bl6xe3tuvwtah" path="res://niveis/níveis/assets/Nivel 1/Backgrounds/fundo3.jpg" id="3_kd3qp"]
 [ext_resource type="Texture2D" uid="uid://buwx6okninqk2" path="res://niveis/níveis/assets/Nivel 1/Backgrounds/fundo4.jpg" id="4_6epq6"]
 [ext_resource type="Texture2D" uid="uid://ii35yu5rxuxe" path="res://niveis/níveis/assets/Nivel 1/plataformas/p1.png" id="5_o46bk"]
 [ext_resource type="Texture2D" uid="uid://dt8m7qym028xc" path="res://niveis/níveis/assets/Nivel 1/plataformas/p11.png" id="6_50uyw"]
+[ext_resource type="Script" uid="uid://dfa24e8dsexu7" path="res://niveis/níveis/assets/Nivel3/zona_de_morte.gd" id="7_cmtk2"]
 [ext_resource type="Texture2D" uid="uid://wdvox7rjg61r" path="res://niveis/níveis/assets/Nivel 1/plataformas/p15.png" id="7_fnctx"]
 [ext_resource type="Texture2D" uid="uid://bpl3e73d5tinh" path="res://niveis/níveis/assets/Nivel 1/plataformas/p10.png" id="8_1t0n7"]
 [ext_resource type="Texture2D" uid="uid://cn0u4ohdihiir" path="res://niveis/níveis/assets/Nivel 1/plataformas/p12.png" id="9_3im4l"]
@@ -23,6 +21,8 @@
 [ext_resource type="PackedScene" uid="uid://ctnsvoyj2po2p" path="res://Personagens/Npcs/Esqueleto/esqueleto.tscn" id="19_mxnq2"]
 [ext_resource type="PackedScene" uid="uid://c3a3strtr3cuj" path="res://Arte/itens/pocao.tscn" id="20_ff7n3"]
 [ext_resource type="PackedScene" uid="uid://5in4yjdx3a7k" path="res://Arte/portal/portal.tscn" id="20_kjctg"]
+[ext_resource type="AudioStream" uid="uid://c6ow2moi27wmx" path="res://Audio/musica_fase.mp3" id="21_musica"]
+[ext_resource type="Script" uid="uid://fsv85nx5df8q" path="res://niveis/musica_fase.gd" id="22_music_script"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7a3jq"]
 size = Vector2(68.44989, 4.1333313)
@@ -60,6 +60,9 @@ size = Vector2(76.20001, 4.3999996)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fx24a"]
 size = Vector2(73, 3.9333305)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mxnq2"]
+size = Vector2(11947.75, 999)
 
 [sub_resource type="Gradient" id="Gradient_ls2kf"]
 offsets = PackedFloat32Array(0, 0.9962406)
@@ -143,7 +146,7 @@ color = Color(0.65882355, 0.4745098, 1, 1)
 [node name="Nivel 1" type="Node2D" unique_id=773381630]
 script = ExtResource("22_music_script")
 
-[node name="MusicaFase" type="AudioStreamPlayer" parent="."]
+[node name="MusicaFase" type="AudioStreamPlayer" parent="." unique_id=1371561700]
 stream = ExtResource("21_musica")
 volume_db = -8.0
 
@@ -473,6 +476,13 @@ texture = ExtResource("3_kd3qp")
 texture_filter = 1
 position = Vector2(8026, 1)
 texture = ExtResource("4_6epq6")
+
+[node name="zona de morte" type="Area2D" parent="Background/fundo4" unique_id=640133965]
+script = ExtResource("7_cmtk2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Background/fundo4/zona de morte" unique_id=1968922902]
+position = Vector2(-3928.875, 1157)
+shape = SubResource("RectangleShape2D_mxnq2")
 
 [node name="Plataformas" type="Node2D" parent="." unique_id=1525889704]
 
