@@ -1,16 +1,15 @@
 [gd_scene format=3 uid="uid://be6dm7uxnkt5u"]
 
-[ext_resource type="Texture2D" uid="uid://bdpipmb46orx6" path="res://assets/Nivel2/Background/fundo.jpg" id="1_3ux85"]
-[ext_resource type="Texture2D" uid="uid://cd10ska1x544t" path="res://assets/Nivel2/Background/fundo2.jpg" id="2_ug47r"]
-[ext_resource type="Texture2D" uid="uid://cq5f4y8iosf06" path="res://assets/Nivel2/Background/fundo3.jpg" id="3_pnk7n"]
-[ext_resource type="Texture2D" uid="uid://dq8v406sujb6o" path="res://assets/Nivel2/Plataformas/plataforma3.png" id="4_1vpmn"]
-[ext_resource type="Texture2D" uid="uid://ikka6kri8erb" path="res://assets/Nivel2/Chao/chao.png" id="5_rrpnc"]
-[ext_resource type="Texture2D" uid="uid://bh32hjul6ormg" path="res://assets/Nivel2/Plataformas/plataforma2_editado.png" id="6_0p6vv"]
-[ext_resource type="Texture2D" uid="uid://m4xgi6aprcfe" path="res://assets/Nivel2/Plataformas/plataforma1_editado.png" id="7_5uoxw"]
-[ext_resource type="Texture2D" uid="uid://if175i4usdq6" path="res://assets/Nivel2/Decoracao/espinhos.png" id="8_t0by4"]
+[ext_resource type="Texture2D" uid="uid://bdpipmb46orx6" path="res://niveis/níveis/assets/Nivel2/Background/fundo.jpg" id="1_3ux85"]
+[ext_resource type="Texture2D" uid="uid://cd10ska1x544t" path="res://niveis/níveis/assets/Nivel2/Background/fundo2.jpg" id="2_ug47r"]
+[ext_resource type="Texture2D" uid="uid://cq5f4y8iosf06" path="res://niveis/níveis/assets/Nivel2/Background/fundo3.jpg" id="3_pnk7n"]
+[ext_resource type="Texture2D" uid="uid://dq8v406sujb6o" path="res://niveis/níveis/assets/Nivel2/Plataformas/plataforma3.png" id="4_1vpmn"]
+[ext_resource type="Texture2D" uid="uid://ikka6kri8erb" path="res://niveis/níveis/assets/Nivel2/Chao/chao.png" id="5_rrpnc"]
+[ext_resource type="Texture2D" uid="uid://bh32hjul6ormg" path="res://niveis/níveis/assets/Nivel2/Plataformas/plataforma2_editado.png" id="6_0p6vv"]
+[ext_resource type="Texture2D" uid="uid://m4xgi6aprcfe" path="res://niveis/níveis/assets/Nivel2/Plataformas/plataforma1_editado.png" id="7_5uoxw"]
+[ext_resource type="Texture2D" uid="uid://if175i4usdq6" path="res://niveis/níveis/assets/Nivel2/Decoracao/espinhos.png" id="8_t0by4"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_crycw"]
-load_path = "res://.godot/imported/chao.png-cfb136517fcf49f61abcc7ebbe5642c2.ctex"
 
 [sub_resource type="Gradient" id="Gradient_crycw"]
 offsets = PackedFloat32Array(0, 0.9962406)
@@ -62,6 +61,60 @@ direction = Vector3(1, -0.2, 0)
 spread = 180.0
 initial_velocity_max = 8.0
 gravity = Vector3(0, -2, 0)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x6e5h"]
+size = Vector2(210.5, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aa6ia"]
+size = Vector2(154.5, 43)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pq7v2"]
+size = Vector2(130.5, 31)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jldop"]
+size = Vector2(1044.5, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tyvxn"]
+size = Vector2(383.5, 62.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wheth"]
+size = Vector2(366, 66)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_064cr"]
+size = Vector2(389.75, 62)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3p2yv"]
+size = Vector2(374, 60.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2gmfi"]
+size = Vector2(1050.5, 75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l73k2"]
+size = Vector2(161.5, 68)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sikd7"]
+size = Vector2(146.5, 63)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bvod8"]
+size = Vector2(132, 62.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_05s5m"]
+size = Vector2(349, 64)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_whyow"]
+size = Vector2(482.25, 78)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mkpk3"]
+size = Vector2(372.25, 82)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_atc7o"]
+size = Vector2(302.25, 67)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s3tr5"]
+size = Vector2(1678.5, 78.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tbxup"]
+size = Vector2(136.5, 62)
 
 [node name="Nivel2" type="Node2D" unique_id=68385128]
 
@@ -478,3 +531,120 @@ process_material = SubResource("ParticleProcessMaterial_x6e5h")
 
 [node name="LuzAmbiente" type="CanvasModulate" parent="." unique_id=8939647]
 color = Color(0.46666667, 0.44313726, 0.5568628, 1)
+
+[node name="Chaos" type="Node2D" parent="." unique_id=470344038]
+
+[node name="Chao1" type="StaticBody2D" parent="Chaos" unique_id=1454804549]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao1" unique_id=1247031368]
+position = Vector2(-1253.25, 529)
+shape = SubResource("RectangleShape2D_x6e5h")
+
+[node name="Chao2" type="StaticBody2D" parent="Chaos" unique_id=1183711642]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao2" unique_id=140404268]
+position = Vector2(-935.25, 437)
+shape = SubResource("RectangleShape2D_aa6ia")
+
+[node name="Chao3" type="StaticBody2D" parent="Chaos" unique_id=145744382]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao3" unique_id=1603210303]
+position = Vector2(-691.25, 558)
+shape = SubResource("RectangleShape2D_pq7v2")
+
+[node name="Chao4" type="StaticBody2D" parent="Chaos" unique_id=1664403958]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao4" unique_id=261640174]
+position = Vector2(11, 469)
+shape = SubResource("RectangleShape2D_jldop")
+
+[node name="Chao5" type="StaticBody2D" parent="Chaos" unique_id=1889121057]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao5" unique_id=615567726]
+position = Vector2(-335, -283)
+shape = SubResource("RectangleShape2D_tyvxn")
+
+[node name="Chao6" type="StaticBody2D" parent="Chaos" unique_id=1473903342]
+position = Vector2(-3, 55)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao6" unique_id=1357387610]
+position = Vector2(672, 177)
+shape = SubResource("RectangleShape2D_wheth")
+
+[node name="Chao7" type="StaticBody2D" parent="Chaos" unique_id=888142735]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao7" unique_id=145856226]
+position = Vector2(1134, 339)
+shape = SubResource("RectangleShape2D_064cr")
+
+[node name="Chao8" type="StaticBody2D" parent="Chaos" unique_id=985026973]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao8" unique_id=2092215910]
+position = Vector2(1522, 38)
+shape = SubResource("RectangleShape2D_3p2yv")
+one_way_collision = true
+
+[node name="Chao9" type="StaticBody2D" parent="Chaos" unique_id=625095263]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao9" unique_id=754938934]
+position = Vector2(2228.75, 406)
+shape = SubResource("RectangleShape2D_2gmfi")
+
+[node name="Chao10" type="StaticBody2D" parent="Chaos" unique_id=885995276]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao10" unique_id=550643954]
+position = Vector2(2854.25, 259)
+shape = SubResource("RectangleShape2D_l73k2")
+one_way_collision = true
+
+[node name="Chao11" type="StaticBody2D" parent="Chaos" unique_id=1178589079]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao11" unique_id=860319507]
+position = Vector2(2995, 146)
+shape = SubResource("RectangleShape2D_sikd7")
+one_way_collision = true
+
+[node name="Chao12" type="StaticBody2D" parent="Chaos" unique_id=932741961]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao12" unique_id=1869605077]
+position = Vector2(3116, 38.75)
+shape = SubResource("RectangleShape2D_bvod8")
+one_way_collision = true
+
+[node name="Chao13" type="StaticBody2D" parent="Chaos" unique_id=1400014268]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao13" unique_id=893873438]
+position = Vector2(3527, 421)
+shape = SubResource("RectangleShape2D_05s5m")
+
+[node name="Chao14" type="StaticBody2D" parent="Chaos" unique_id=766252299]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao14" unique_id=684944206]
+position = Vector2(4047, 285)
+shape = SubResource("RectangleShape2D_whyow")
+
+[node name="Chao15" type="StaticBody2D" parent="Chaos" unique_id=506233534]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao15" unique_id=2135906250]
+position = Vector2(4467.875, 31)
+shape = SubResource("RectangleShape2D_mkpk3")
+one_way_collision = true
+
+[node name="Chao16" type="StaticBody2D" parent="Chaos" unique_id=1173778654]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao16" unique_id=1981574448]
+position = Vector2(4683, -59)
+shape = SubResource("RectangleShape2D_atc7o")
+one_way_collision = true
+
+[node name="Chao17" type="StaticBody2D" parent="Chaos" unique_id=890900441]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao17" unique_id=1288266026]
+position = Vector2(5830.75, 472.75)
+shape = SubResource("RectangleShape2D_s3tr5")
+
+[node name="Chao18" type="StaticBody2D" parent="Chaos" unique_id=352553443]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaos/Chao18" unique_id=1498922765]
+position = Vector2(6753, 280)
+shape = SubResource("RectangleShape2D_tbxup")

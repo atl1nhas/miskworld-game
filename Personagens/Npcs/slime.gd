@@ -17,6 +17,7 @@ var tempo_dano = 0.0
 
 
 func _ready():
+	add_to_group("inimigos")   # a magia da Sky procura por esse grupo
 	animacao.play("idle")
 
 
@@ -28,6 +29,14 @@ func _physics_process(delta):
 	# Procura o Player caso ainda não tenha encontrado
 	if jogador == null:
 		jogador = get_tree().get_first_node_in_group("player")
+
+	# Sky morta: para de perseguir e de causar dano
+	if jogador != null and jogador.esta_morto:
+		velocity.x = 0
+		tempo_dano = 0.0
+		animacao.play("idle")
+		move_and_slide()
+		return
 
 	# Perseguição do Player
 	if jogador == null:

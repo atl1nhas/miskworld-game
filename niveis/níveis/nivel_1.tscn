@@ -105,6 +105,96 @@ size = Vector2(279.2, 8.200001)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_86ap7"]
 size = Vector2(46.200012, 5.133333)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x6e5h"]
+size = Vector2(413, 70)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aa6ia"]
+size = Vector2(134, 36.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pq7v2"]
+size = Vector2(121, 34)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jldop"]
+size = Vector2(137, 33.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tyvxn"]
+size = Vector2(594, 47.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wheth"]
+size = Vector2(659, 54)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_064cr"]
+size = Vector2(94, 17.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sikd7"]
+size = Vector2(109, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bvod8"]
+size = Vector2(476, 53)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_05s5m"]
+size = Vector2(209, 40.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3p2yv"]
+size = Vector2(167, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l73k2"]
+size = Vector2(705, 54)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_whyow"]
+size = Vector2(359, 44)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mkpk3"]
+size = Vector2(262, 35)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_atc7o"]
+size = Vector2(122, 29.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s3tr5"]
+size = Vector2(128, 31.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fkhek"]
+size = Vector2(134.75, 28.625)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tbxup"]
+size = Vector2(80, 17)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u78vr"]
+size = Vector2(61.25, 13.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a3jio"]
+size = Vector2(76, 15)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0rmbo"]
+size = Vector2(75, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gl74p"]
+size = Vector2(58, 12.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3lplo"]
+size = Vector2(336, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mcd2e"]
+size = Vector2(1538, 46)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ybkep"]
+size = Vector2(125.5, 22)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kj0h3"]
+size = Vector2(104.5, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iv6v1"]
+size = Vector2(79, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xyl0n"]
+size = Vector2(88.5, 21)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u826p"]
+size = Vector2(70, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4hwix"]
+size = Vector2(766, 30)
+
 [node name="Nivel 1" type="Node2D" unique_id=773381630]
 
 [node name="Background" type="Node2D" parent="." unique_id=1031448033]
@@ -451,19 +541,241 @@ position = Vector2(-37, 422)
 position = Vector2(1072, 436)
 scale = Vector2(1, 1)
 
-[node name="Chao" type="StaticBody2D" parent="." unique_id=1611920044]
+[node name="Chaoss" type="Node2D" parent="." unique_id=1994067529]
+
+[node name="Chao" type="StaticBody2D" parent="Chaoss" unique_id=1611920044]
 position = Vector2(576, 590)
 scale = Vector2(5, 15)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chao" unique_id=1284813128]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao" unique_id=1284813128]
 position = Vector2(-19.400017, 1.7000008)
 shape = SubResource("RectangleShape2D_v2vxo")
 
-[node name="Chao2" type="StaticBody2D" parent="." unique_id=361785974]
+[node name="Chao2" type="StaticBody2D" parent="Chaoss" unique_id=361785974]
 position = Vector2(576, 590)
 scale = Vector2(5, 15)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Chao2" unique_id=1184346993]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao2" unique_id=1184346993]
 position = Vector2(141.9, -10.900003)
 shape = SubResource("RectangleShape2D_86ap7")
 one_way_collision = true
+
+[node name="Chao3" type="StaticBody2D" parent="Chaoss" unique_id=642535855]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao3" unique_id=203678364]
+position = Vector2(1655, 276)
+shape = SubResource("RectangleShape2D_x6e5h")
+
+[node name="Chao4" type="StaticBody2D" parent="Chaoss" unique_id=609170793]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao4" unique_id=1377365205]
+position = Vector2(1976, 175.75)
+shape = SubResource("RectangleShape2D_aa6ia")
+one_way_collision = true
+
+[node name="Chao5" type="StaticBody2D" parent="Chaoss" unique_id=842013078]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao5" unique_id=1885882474]
+position = Vector2(2116, 50)
+shape = SubResource("RectangleShape2D_pq7v2")
+one_way_collision = true
+
+[node name="Chao6" type="StaticBody2D" parent="Chaoss" unique_id=1068049454]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao6" unique_id=1005769394]
+position = Vector2(1922, -95)
+shape = SubResource("RectangleShape2D_jldop")
+one_way_collision = true
+
+[node name="Chao7" type="StaticBody2D" parent="Chaoss" unique_id=2026287853]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao7" unique_id=661728739]
+position = Vector2(1444, -116)
+shape = SubResource("RectangleShape2D_tyvxn")
+
+[node name="Chao8" type="StaticBody2D" parent="Chaoss" unique_id=1878851048]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao8" unique_id=961902650]
+position = Vector2(2692, 276)
+shape = SubResource("RectangleShape2D_wheth")
+
+[node name="Chao9" type="StaticBody2D" parent="Chaoss" unique_id=1451668936]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao9" unique_id=1045101139]
+position = Vector2(3034, 175)
+shape = SubResource("RectangleShape2D_064cr")
+one_way_collision = true
+
+[node name="Chao10" type="StaticBody2D" parent="Chaoss" unique_id=1026338593]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao10" unique_id=1184748054]
+position = Vector2(3069, 137)
+shape = SubResource("RectangleShape2D_sikd7")
+one_way_collision = true
+
+[node name="Chao11" type="StaticBody2D" parent="Chaoss" unique_id=374348876]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao11" unique_id=599298004]
+position = Vector2(3122, 94)
+shape = SubResource("RectangleShape2D_sikd7")
+one_way_collision = true
+
+[node name="Chao12" type="StaticBody2D" parent="Chaoss" unique_id=1499901311]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao12" unique_id=1682023091]
+position = Vector2(3176, 50)
+shape = SubResource("RectangleShape2D_sikd7")
+one_way_collision = true
+
+[node name="Chao13" type="StaticBody2D" parent="Chaoss" unique_id=69930022]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao13" unique_id=331210232]
+position = Vector2(3237.5, 7)
+shape = SubResource("RectangleShape2D_sikd7")
+one_way_collision = true
+
+[node name="Chao14" type="StaticBody2D" parent="Chaoss" unique_id=890587432]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao14" unique_id=381755774]
+position = Vector2(3514, 30)
+shape = SubResource("RectangleShape2D_bvod8")
+
+[node name="Chao15" type="StaticBody2D" parent="Chaoss" unique_id=1896563549]
+position = Vector2(4634, -1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao15" unique_id=922127763]
+position = Vector2(-668.5, 332.75)
+shape = SubResource("RectangleShape2D_05s5m")
+
+[node name="Chao16" type="StaticBody2D" parent="Chaoss" unique_id=1388133851]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao16" unique_id=690070796]
+position = Vector2(4253, 460)
+shape = SubResource("RectangleShape2D_3p2yv")
+
+[node name="Chao17" type="StaticBody2D" parent="Chaoss" unique_id=805069303]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao17" unique_id=733467912]
+position = Vector2(4763.5, 397)
+shape = SubResource("RectangleShape2D_l73k2")
+
+[node name="Chao18" type="StaticBody2D" parent="Chaoss" unique_id=559561413]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao18" unique_id=1307759498]
+position = Vector2(5343, 263)
+shape = SubResource("RectangleShape2D_whyow")
+one_way_collision = true
+
+[node name="Chao19" type="StaticBody2D" parent="Chaoss" unique_id=771935894]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao19" unique_id=1426709063]
+position = Vector2(5734, 302)
+shape = SubResource("RectangleShape2D_mkpk3")
+
+[node name="Chao20" type="StaticBody2D" parent="Chaoss" unique_id=1980421684]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao20" unique_id=1293209203]
+position = Vector2(5969, 247.375)
+shape = SubResource("RectangleShape2D_atc7o")
+one_way_collision = true
+
+[node name="Chao21" type="StaticBody2D" parent="Chaoss" unique_id=2004177971]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao21" unique_id=763081476]
+position = Vector2(6136, 190)
+shape = SubResource("RectangleShape2D_s3tr5")
+one_way_collision = true
+
+[node name="Chao22" type="StaticBody2D" parent="Chaoss" unique_id=1452060548]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao22" unique_id=1557300496]
+position = Vector2(6308.625, 113.6875)
+shape = SubResource("RectangleShape2D_fkhek")
+one_way_collision = true
+
+[node name="Chao23" type="StaticBody2D" parent="Chaoss" unique_id=942416641]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao23" unique_id=1023083870]
+position = Vector2(6456, 54.5)
+shape = SubResource("RectangleShape2D_tbxup")
+one_way_collision = true
+
+[node name="Chao24" type="StaticBody2D" parent="Chaoss" unique_id=831211467]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao24" unique_id=317395245]
+position = Vector2(6480, 23)
+shape = SubResource("RectangleShape2D_u78vr")
+one_way_collision = true
+
+[node name="Chao25" type="StaticBody2D" parent="Chaoss" unique_id=223817468]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao25" unique_id=2078534025]
+position = Vector2(6524, -5)
+shape = SubResource("RectangleShape2D_a3jio")
+one_way_collision = true
+
+[node name="Chao26" type="StaticBody2D" parent="Chaoss" unique_id=258097967]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao26" unique_id=310735984]
+position = Vector2(6560, -34)
+shape = SubResource("RectangleShape2D_0rmbo")
+one_way_collision = true
+
+[node name="Chao27" type="StaticBody2D" parent="Chaoss" unique_id=142105411]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao27" unique_id=373194044]
+position = Vector2(6582, -61.25)
+shape = SubResource("RectangleShape2D_gl74p")
+one_way_collision = true
+
+[node name="Chao28" type="StaticBody2D" parent="Chaoss" unique_id=927830092]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao28" unique_id=642436098]
+position = Vector2(6780, -49)
+shape = SubResource("RectangleShape2D_3lplo")
+
+[node name="Chao29" type="StaticBody2D" parent="Chaoss" unique_id=1779986181]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao29" unique_id=2105596804]
+position = Vector2(7595, 555)
+shape = SubResource("RectangleShape2D_mcd2e")
+
+[node name="Chao30" type="StaticBody2D" parent="Chaoss" unique_id=915466279]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao30" unique_id=2011786969]
+position = Vector2(8394, 483)
+shape = SubResource("RectangleShape2D_ybkep")
+one_way_collision = true
+
+[node name="Chao31" type="StaticBody2D" parent="Chaoss" unique_id=1377958307]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao31" unique_id=983132620]
+position = Vector2(8439.75, 434)
+shape = SubResource("RectangleShape2D_kj0h3")
+
+[node name="Chao32" type="StaticBody2D" parent="Chaoss" unique_id=2035705204]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao32" unique_id=768679826]
+position = Vector2(8484, 393)
+shape = SubResource("RectangleShape2D_iv6v1")
+one_way_collision = true
+
+[node name="Chao33" type="StaticBody2D" parent="Chaoss" unique_id=302320925]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao33" unique_id=2145217003]
+position = Vector2(8532, 354)
+shape = SubResource("RectangleShape2D_xyl0n")
+one_way_collision = true
+
+[node name="Chao34" type="StaticBody2D" parent="Chaoss" unique_id=815913561]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao34" unique_id=1788895855]
+position = Vector2(8575, 313)
+shape = SubResource("RectangleShape2D_u826p")
+one_way_collision = true
+
+[node name="Chao35" type="StaticBody2D" parent="Chaoss" unique_id=337290914]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao35" unique_id=304298338]
+position = Vector2(8992, 302)
+shape = SubResource("RectangleShape2D_4hwix")
