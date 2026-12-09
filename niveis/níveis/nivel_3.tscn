@@ -195,31 +195,6 @@ position = Vector2(448.23596, -9.483626)
 scale = Vector2(0.829847, 0.87423354)
 texture = ExtResource("11_63hhv")
 
-[node name="espinhos7" type="Sprite2D" parent="Obstaculos/espinhos7/espinhos8" unique_id=425494842]
-position = Vector2(920, 777.00006)
-scale = Vector2(1.8416666, 1.4717155)
-texture = ExtResource("11_63hhv")
-
-[node name="espinhos9" type="Sprite2D" parent="Obstaculos/espinhos7" unique_id=1162176006]
-position = Vector2(-594, 772)
-scale = Vector2(3.2729166, 2.1824815)
-texture = ExtResource("11_63hhv")
-
-[node name="espinhos7" type="Sprite2D" parent="Obstaculos/espinhos7/espinhos9" unique_id=2013242725]
-position = Vector2(920, 777.00006)
-scale = Vector2(1.8416666, 1.4717155)
-texture = ExtResource("11_63hhv")
-
-[node name="espinhos8" type="Sprite2D" parent="Obstaculos/espinhos7/espinhos9" unique_id=1142681723]
-position = Vector2(312.25, 782.59375)
-scale = Vector2(2.2958333, 1.9183387)
-texture = ExtResource("11_63hhv")
-
-[node name="espinhos7" type="Sprite2D" parent="Obstaculos/espinhos7/espinhos9/espinhos8" unique_id=1566994196]
-position = Vector2(920, 777.00006)
-scale = Vector2(1.8416666, 1.4717155)
-texture = ExtResource("11_63hhv")
-
 [node name="espinhos2" type="Sprite2D" parent="Obstaculos" unique_id=83520251]
 position = Vector2(454, 149)
 rotation = 3.1415927
