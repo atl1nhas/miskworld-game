@@ -12,16 +12,6 @@
 [ext_resource type="Texture2D" uid="uid://cjc05e0wsnyme" path="res://niveis/níveis/assets/Nivel3/Decoracao/placa.webp" id="10_30wi5"]
 [ext_resource type="Texture2D" uid="uid://cxhh74o5o0lee" path="res://niveis/níveis/assets/Nivel3/Decoracao/espinhoteto.webp" id="11_63hhv"]
 [ext_resource type="Texture2D" uid="uid://bjwjf1dalw0o8" path="res://niveis/níveis/assets/Nivel3/Obstaculos/espinho1.webp" id="12_w66hf"]
-[ext_resource type="PackedScene" uid="uid://5in4yjdx3a7k" path="res://Arte/portal/portal.tscn" id="13_l1bu4"]
-[ext_resource type="PackedScene" uid="uid://bp6wdplneiynb" path="res://Personagens/Npcs/slime.tscn" id="14_qy0bo"]
-[ext_resource type="PackedScene" uid="uid://djq74tywrn3l1" path="res://Personagens/Sky/scene/sky.tscn" id="15_7sv20"]
-[ext_resource type="PackedScene" uid="uid://ctnsvoyj2po2p" path="res://Personagens/Npcs/Esqueleto/esqueleto.tscn" id="16_0w8pk"]
-[ext_resource type="Script" uid="uid://dbck73ne6koop" path="res://niveis/camera_2d.gd" id="17_0w8pk"]
-[ext_resource type="PackedScene" uid="uid://b8pgrqcub2f00" path="res://timer.tscn" id="18_ve3do"]
-[ext_resource type="Script" uid="uid://dfa24e8dsexu7" path="res://niveis/níveis/assets/Nivel3/zona_de_morte.gd" id="19_ve3do"]
-[ext_resource type="PackedScene" uid="uid://bnv0amdq1ikhy" path="res://niveis/hud.tscn" id="22_3ovno"]
-[ext_resource type="AudioStream" uid="uid://c6ow2moi27wmx" path="res://Audio/musica_fase.mp3" id="24_musica"]
-[ext_resource type="Script" uid="uid://fsv85nx5df8q" path="res://niveis/musica_fase.gd" id="25_music_script"]
 
 [sub_resource type="Gradient" id="Gradient_5ipfx"]
 offsets = PackedFloat32Array(0, 0.981203)
@@ -75,30 +65,31 @@ gradient = SubResource("Gradient_lswos")
 fill = 1
 fill_from = Vector2(0.46412557, 0.52242154)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_auodq"]
-size = Vector2(1693.5, 384)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x6e5h"]
+size = Vector2(753.5, 58)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_7fmvd"]
-size = Vector2(4743.5, 553)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aa6ia"]
+size = Vector2(2301, 40)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_fx24a"]
-size = Vector2(786, 583.5)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pq7v2"]
+size = Vector2(1574, 44)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_jg0u2"]
-size = Vector2(2302.5, 602)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jldop"]
+size = Vector2(145, 26)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_wof2h"]
-size = Vector2(3284, 136)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tyvxn"]
+size = Vector2(3587.5, 44)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_mij16"]
-size = Vector2(8351.5, 999)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wheth"]
+size = Vector2(796, 33.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_064cr"]
+size = Vector2(30, 435)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3p2yv"]
+size = Vector2(53, 499)
 
 [node name="Nivel3" type="Node2D" unique_id=2041723721]
-script = ExtResource("25_music_script")
-
-[node name="MusicaFase" type="AudioStreamPlayer" parent="." unique_id=811852477]
-stream = ExtResource("24_musica")
-volume_db = -8.0
 
 [node name="Background" type="Node2D" parent="." unique_id=1105520958]
 modulate = Color(1, 0.85490197, 1, 1)
@@ -295,78 +286,53 @@ position = Vector2(3402, 873.49994)
 scale = Vector2(51.968754, 13.046873)
 texture = SubResource("GradientTexture2D_064cr")
 
-[node name="Portal" parent="." unique_id=916877430 instance=ExtResource("13_l1bu4")]
-position = Vector2(-796, 45)
-rotation = 3.1415927
-proxima_cena = "uid://be6dm7uxnkt5u"
+[node name="Chaoss" type="Node2D" parent="." unique_id=1340099109]
 
-[node name="Node2D" type="Node2D" parent="." unique_id=1127575991]
+[node name="Chao1" type="StaticBody2D" parent="Chaoss" unique_id=1806180778]
 
-[node name="EmberSlime" parent="Node2D" unique_id=126382294 instance=ExtResource("14_qy0bo")]
-position = Vector2(793, 423.00003)
-scale = Vector2(5, 5)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao1" unique_id=976171249]
+position = Vector2(-453.75, 207)
+shape = SubResource("RectangleShape2D_x6e5h")
 
-[node name="Sky" parent="Node2D" unique_id=111026711 instance=ExtResource("15_7sv20")]
-position = Vector2(-676, 28)
+[node name="Chao2" type="StaticBody2D" parent="Chaoss" unique_id=834453950]
 
-[node name="Esqueleto" parent="Node2D" unique_id=1616113235 instance=ExtResource("16_0w8pk")]
-position = Vector2(4261, 514.0002)
-scale = Vector2(5, 5)
-alcance_visao = 999.0
-vida = 500
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao2" unique_id=1599069758]
+position = Vector2(1278.5, 203)
+shape = SubResource("RectangleShape2D_aa6ia")
 
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1641784924]
+[node name="Chao3" type="StaticBody2D" parent="Chaoss" unique_id=552031643]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=34597601]
-position = Vector2(-13.75, 1362)
-shape = SubResource("RectangleShape2D_auodq")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao3" unique_id=913052405]
+position = Vector2(37, 1202)
+shape = SubResource("RectangleShape2D_pq7v2")
 
-[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1828333280]
+[node name="Chao4" type="StaticBody2D" parent="Chaoss" unique_id=740082777]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=837662369]
-position = Vector2(3206.25, 1471)
-shape = SubResource("RectangleShape2D_7fmvd")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao4" unique_id=507040232]
+position = Vector2(918, 1150)
+shape = SubResource("RectangleShape2D_jldop")
+one_way_collision = true
 
-[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=926139978]
+[node name="Chao5" type="StaticBody2D" parent="Chaoss" unique_id=2107975808]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1870631567]
-position = Vector2(-442, 461.25)
-shape = SubResource("RectangleShape2D_fx24a")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao5" unique_id=796781801]
+position = Vector2(2778.25, 1229)
+shape = SubResource("RectangleShape2D_tyvxn")
 
-[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=663475326]
+[node name="Chao6" type="StaticBody2D" parent="Chaoss" unique_id=1307236056]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=2084015664]
-position = Vector2(1279.75, 467)
-shape = SubResource("RectangleShape2D_jg0u2")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao6" unique_id=1447037110]
+position = Vector2(5150, 1210.375)
+shape = SubResource("RectangleShape2D_wheth")
 
-[node name="StaticBody2D5" type="StaticBody2D" parent="." unique_id=1781187013]
+[node name="Chao7" type="StaticBody2D" parent="Chaoss" unique_id=379683513]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D5" unique_id=1096055727]
-position = Vector2(810, -237)
-shape = SubResource("RectangleShape2D_wof2h")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao7" unique_id=267569796]
+position = Vector2(2440, -15.5)
+shape = SubResource("RectangleShape2D_064cr")
 
-[node name="StaticBody2D6" type="StaticBody2D" parent="." unique_id=1914018895]
+[node name="Chao8" type="StaticBody2D" parent="Chaoss" unique_id=386141352]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D6" unique_id=494375461]
-position = Vector2(3535, 41)
-shape = SubResource("RectangleShape2D_jg0u2")
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=487041494 node_paths=PackedStringArray("target")]
-position = Vector2(576, 324)
-zoom = Vector2(0.8, 0.8)
-limit_enabled = false
-script = ExtResource("17_0w8pk")
-target = NodePath("../Node2D/Sky")
-usar_limite_y = false
-
-[node name="timer" parent="Camera2D" unique_id=584174954 instance=ExtResource("18_ve3do")]
-position = Vector2(-576, -324)
-
-[node name="zona de morte" type="Area2D" parent="." unique_id=33231910]
-script = ExtResource("19_ve3do")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="zona de morte" unique_id=1084114592]
-position = Vector2(2771.25, 1768)
-shape = SubResource("RectangleShape2D_mij16")
-
-[node name="HUD" parent="." unique_id=1922965063 instance=ExtResource("22_3ovno")]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaoss/Chao8" unique_id=782329525]
+position = Vector2(-776, 973)
+shape = SubResource("RectangleShape2D_3p2yv")
